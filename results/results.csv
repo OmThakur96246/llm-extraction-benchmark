@@ -1,0 +1,2 @@
+﻿model,posts,role %,company %,location %,min_experience_years %,salary %,skills precision %,skills recall %,valid JSON %,invented values,seconds per post,USD per 1000 posts
+Llama 3.2 3B (local),5,80.0,80.0,80.0,80.0,80.0,92.8571,100.0,100.0,4,12.4879,0.0

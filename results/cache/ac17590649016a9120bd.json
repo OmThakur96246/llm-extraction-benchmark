@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"Senior Data Analyst\", \"company\": \"Lumen Orchard\", \"location\": \"Berlin\", \"skills\": [\"SQL\", \"Tableau\"], \"min_experience_years\": 5, \"salary\": null}",
+ "seconds": 8.466748500009999,
+ "cost": 0.0
+}

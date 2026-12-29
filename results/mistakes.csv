@@ -1,0 +1,7 @@
+﻿model,post,field,expected,got,type
+Llama 3.2 3B (local),p03,company,,null,invented
+Llama 3.2 3B (local),p03,salary,upto 90k per month,90k,wrong
+Llama 3.2 3B (local),p04,skills,,console builds,wrong
+Llama 3.2 3B (local),p05,role,,Kubernetes/Terraform Engineer,invented
+Llama 3.2 3B (local),p05,location,,Remote,invented
+Llama 3.2 3B (local),p05,min_experience_years,,1.5,invented

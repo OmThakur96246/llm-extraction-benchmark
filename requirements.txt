@@ -1,0 +1,7 @@
+litellm==1.115.1
+matplotlib==3.11.2
+pandas==3.1.2
+pydantic==2.14.4
+pytest==9.2.0
+python-dotenv==1.2.5
+tenacity==9.2.1

@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"React Developer\", \"company\": \"null\", \"location\": \"Remote\", \"skills\": [\"reactjs\", \"typescript\", \"redux\"], \"min_experience_years\": 3, \"salary\": \"90k\"}",
+ "seconds": 8.398431500187144,
+ "cost": 0.0
+}

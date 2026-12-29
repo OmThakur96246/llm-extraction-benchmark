@@ -1,0 +1,5 @@
+{"id": "p01", "role": "Backend Developer", "company": "Nimbus Cart", "location": "Pune", "skills": ["Python", "Django", "PostgreSQL", "Docker"], "min_experience_years": 2, "salary": "₹8-12 LPA"}
+{"id": "p02", "role": "Senior Data Analyst", "company": "Lumen Orchard", "location": "Berlin", "skills": ["SQL", "Tableau"], "min_experience_years": 5, "salary": null}
+{"id": "p03", "role": "react developer", "company": null, "location": "Remote", "skills": ["reactjs", "typescript", "redux"], "min_experience_years": 3, "salary": "upto 90k per month"}
+{"id": "p04", "role": "Junior QA Tester", "company": "Fernway Games", "location": "Leeds", "skills": ["Jira"], "min_experience_years": 0, "salary": "£24,500 a year"}
+{"id": "p05", "role": null, "company": "Quillstone", "location": null, "skills": ["Kubernetes", "Terraform", "AWS"], "min_experience_years": null, "salary": null}
