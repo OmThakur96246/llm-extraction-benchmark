@@ -1,62 +1,30 @@
 import json
 import os
-from pathlib import Path
 
-import litellm
 import matplotlib
+import openai
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
-from dotenv import load_dotenv
 
-from extract import extract
-from schema import JobPost
+from data import RESULTS, ROOT, load_data
+from extract import explain, extract
+from models import all_models
 from score import SIMPLE_FIELDS, precision_recall, score_post
 
-ROOT = Path(__file__).parent.parent
-RESULTS = ROOT / "results"
-
-# Name in the results -> (LiteLLM model id, call settings). Swap models here.
-# After litellm_proxy/ use a name that src/list_models.py prints.
-# Current Claude models reject temperature, so only the local model sets it.
-CLAUDE = {"max_tokens": 8000, "num_retries": 2}
-MODELS = {
-    "Llama 3.2 3B (local)": ("ollama_chat/llama3.2:3b", {"max_tokens": 1000, "temperature": 0}),
-    "Claude Haiku 5.5": ("litellm_proxy/anthropic/claude-haiku-5-5", CLAUDE),
-    "Claude Opus 5.6": ("litellm_proxy/anthropic/claude-opus-5-6", CLAUDE),
-}
-# LiteLLM 1.115.1 has no price for this model. $4 / $20 per million tokens, December 2026.
-litellm.register_model({"claude-opus-5-6": {
-    "input_cost_per_token": 4e-6, "output_cost_per_token": 20e-6, "litellm_provider": "anthropic", "mode": "chat",
-}})
-COLORS = dict(zip(MODELS, ["#257de0", "#f47230", "#00b894"]))
+PALETTE = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 
 
-def read_jsonl(path):
-    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
-
-
-def load_data():
-    posts = {row["id"]: row["text"] for row in read_jsonl(ROOT / "data" / "posts.jsonl")}
-    answers = {}
-    for row in read_jsonl(ROOT / "data" / "answers.jsonl"):
-        post_id = row.pop("id")
-        if post_id not in posts or post_id in answers:
-            raise SystemExit(f"answers.jsonl: {post_id} is a duplicate or has no post")
-        answers[post_id] = JobPost.model_validate(row)
-    return posts, answers
-
-
-def benchmark(name, posts, answers):
-    """Run one model on every labelled post. Returns (table row, list of mistakes)."""
-    model, params = MODELS[name]
+def benchmark(name, model, params, posts, answers):
+    """Run one model on every labelled post. Returns (table row, post id -> output and mistakes)."""
     n = len(answers)
     valid = invented = tp = fp = fn = 0
     seconds = cost = 0.0
     correct = dict.fromkeys(SIMPLE_FIELDS, 0)
-    mistakes = []
-    for post_id, answer in answers.items():
+    details = {}
+    for done, (post_id, answer) in enumerate(answers.items(), 1):
+        print(f"{name}: post {done} of {n}", flush=True)
         predicted, post_seconds, post_cost = extract(model, params, posts[post_id])
         s = score_post(predicted, answer, posts[post_id])
         valid += predicted is not None
@@ -66,7 +34,12 @@ def benchmark(name, posts, answers):
         tp, fp, fn = tp + s["tp"], fp + s["fp"], fn + s["fn"]
         for field in SIMPLE_FIELDS:
             correct[field] += s["correct"][field]
-        mistakes += [(name, post_id, *m) for m in s["mistakes"]]
+        details[post_id] = {
+            "output": predicted and predicted.model_dump(),
+            "seconds": post_seconds,
+            "cost_usd": None if post_cost != post_cost else post_cost,  # NaN (unknown) is not valid JSON
+            "mistakes": s["mistakes"],
+        }
     precision, recall = precision_recall(tp, fp, fn)
     row = {
         "model": name,
@@ -79,17 +52,19 @@ def benchmark(name, posts, answers):
         "seconds per post": seconds / n,
         "USD per 1000 posts": 1000 * cost / n,
     }
-    return row, mistakes
+    return row, details
 
 
-def save_chart(table):
+def save_chart(table, names):
     columns = [c for c in table.columns if c.endswith("%") and c != "valid JSON %"]
-    fig, ax = plt.subplots(figsize=(10, 4.5), facecolor="#ffffff")
+    fig, ax = plt.subplots(figsize=(13, 4.5), facecolor="#ffffff")
     ax.set_facecolor("#ffffff")
     width = 0.8 / len(table)
+    # shortcut: models after the eighth share grey, split the chart if you compare that many
+    colors = dict(zip(names, PALETTE))
     for i, (name, row) in enumerate(table.iterrows()):
         x = [c + (i - (len(table) - 1) / 2) * width for c in range(len(columns))]
-        bars = ax.bar(x, row[columns], width, label=name, color=COLORS[name], edgecolor="#ffffff", linewidth=2)
+        bars = ax.bar(x, row[columns], width, label=name, color=colors.get(name, "#8a8a8a"), edgecolor="#ffffff", linewidth=2)
         ax.bar_label(bars, fmt="%.0f", fontsize=8, color="#666666", padding=1)
     ax.set_xticks(range(len(columns)), [c.removesuffix(" %").replace("_", " ").replace(" ", "\n") for c in columns])
     ax.set_ylim(0, 105)
@@ -99,32 +74,34 @@ def save_chart(table):
     ax.set_axisbelow(True)
     ax.spines[["top", "right", "left"]].set_visible(False)
     ax.tick_params(length=0)
-    ax.legend(frameon=False, ncols=3, loc="lower left", bbox_to_anchor=(0, 1), borderaxespad=0.2)
+    ax.legend(frameon=False, ncols=len(table), loc="lower left", bbox_to_anchor=(0, 1), borderaxespad=0.2)
     fig.savefig(RESULTS / "accuracy.png", dpi=150, bbox_inches="tight")
 
 
 def main():
-    load_dotenv(ROOT / ".env")
+    models = all_models()
     posts, answers = load_data()
     print(f"{len(answers)} of {len(posts)} posts have an answer; only those are scored.")
 
-    rows, mistakes, skipped = [], [], []
-    for name in MODELS:
-        if MODELS[name][0].startswith("litellm_proxy/") and not (
+    rows, mistakes, predictions, skipped = [], [], [], {}
+    for name, (model, params) in models.items():
+        if model.startswith("litellm_proxy/") and "api_base" not in params and not (
             os.getenv("LITELLM_PROXY_API_BASE") and os.getenv("LITELLM_PROXY_API_KEY")
         ):
-            skipped.append(name)
+            skipped[name] = "No LiteLLM URL or key in .env"
             print(f"SKIPPED {name}: set LITELLM_PROXY_API_BASE and LITELLM_PROXY_API_KEY in .env")
             continue
-        print(f"Running {name} ...", flush=True)
         try:
-            row, model_mistakes = benchmark(name, posts, answers)
-        except (litellm.AuthenticationError, litellm.APIConnectionError, litellm.NotFoundError) as error:
-            skipped.append(name)
-            print(f"  SKIPPED: {type(error).__name__}: {str(error).splitlines()[0][:200]}")
+            row, details = benchmark(name, model, params, posts, answers)
+        except openai.OpenAIError as error:
+            skipped[name] = explain(error)
+            print(f"SKIPPED {name}: {skipped[name]}", flush=True)
             continue
         rows.append(row)
-        mistakes += model_mistakes
+        mistakes += [(name, post_id, *m) for post_id, d in details.items() for m in d["mistakes"]]
+        for post_id, d in details.items():
+            del d["mistakes"]
+            predictions.append({"model_id": name, "post_id": post_id, **d})
     if not rows:
         raise SystemExit("No model could run. Check that Ollama is running and .env has your key.")
 
@@ -134,9 +111,19 @@ def main():
     pd.DataFrame(mistakes, columns=["model", "post", "field", "expected", "got", "type"]).to_csv(
         RESULTS / "mistakes.csv", index=False, encoding="utf-8-sig"
     )
-    save_chart(table)
+    save_chart(table, models)
+    page = {
+        "models": [
+            {"id": name, "name": name, "type": "Runs on your laptop" if models[name][0].startswith("ollama") else "API"}
+            for name in table.index
+        ],
+        "posts": [{"id": i, "text": posts[i], "answer": a.model_dump()} for i, a in answers.items()],
+        "predictions": predictions,
+        "skipped": skipped,
+    }
+    (RESULTS / "results.json").write_text(json.dumps(page, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\n" + table.T.to_string())
-    print(f"\nSaved results.csv, mistakes.csv and accuracy.png in {RESULTS}")
+    print(f"\nSaved results.csv, results.json, mistakes.csv and accuracy.png in {RESULTS}")
     if skipped:
         raise SystemExit(f"INCOMPLETE: skipped {', '.join(skipped)}")
 

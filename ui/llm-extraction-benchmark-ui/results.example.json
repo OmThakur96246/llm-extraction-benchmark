@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "small-local",
+      "name": "Your model name",
+      "type": "Local"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "text": "Hiring Python Developer...",
+      "answer": {
+        "role": "Python Developer",
+        "company": null,
+        "location": "Pune",
+        "skills": [
+          "Python",
+          "Django"
+        ],
+        "min_experience_years": 3,
+        "salary": null
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "model_id": "small-local",
+      "post_id": "post-1",
+      "output": {
+        "role": "Python Developer",
+        "company": null,
+        "location": "Pune",
+        "skills": [
+          "Python"
+        ],
+        "min_experience_years": 3,
+        "salary": null
+      },
+      "seconds": 2.1,
+      "cost_usd": 0
+    }
+  ]
+}

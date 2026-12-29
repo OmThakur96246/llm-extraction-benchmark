@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n    \"role\": \"Backend Developer\",\n    \"company\": \"Nimbus Cart\",\n    \"location\": \"Pune\",\n    \"skills\": [\"Python\", \"Django\", \"PostgreSQL\", \"Docker\"],\n    \"min_experience_years\": 2,\n    \"salary\": null\n}",
+ "seconds": 22.96300799981691,
+ "cost": 0.0
+}

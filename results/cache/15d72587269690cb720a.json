@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": null,\n  \"company\": \"Quillstone\",\n  \"location\": \"Remote\",\n  \"skills\": [\"Kubernetes\", \"Terraform\", \"AWS\"],\n  \"min_experience_years\": 0,\n  \"salary\": null\n}",
+ "seconds": 9.57806079997681,
+ "cost": 0.0
+}

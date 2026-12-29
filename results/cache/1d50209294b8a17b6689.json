@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Backend Developer\", \"company\": \"Nimbus Cart\", \"location\": \"Pune\", \"skills\": [\"Python\", \"Django\", \"PostgreSQL\", \"Docker\"], \"min_experience_years\": 2, \"salary\": \"₹8-12 LPA\"}",
+ "seconds": 1.7793784998357296,
+ "cost": 0.0001743
+}

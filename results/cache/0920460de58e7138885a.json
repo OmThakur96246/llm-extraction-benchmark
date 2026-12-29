@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n  \"role\": \"Kubernetes Engineer\",\n  \"company\": \"Quillstone\",\n  \"location\": \"Remote\",\n  \"skills\": [\"Kubernetes\", \"Terraform\", \"AWS\"],\n  \"min_experience_years\": 1,\n  \"salary\": null\n}",
+ "seconds": 9.073417899897322,
+ "cost": 0.0
+}

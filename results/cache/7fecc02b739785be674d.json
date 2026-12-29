@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Junior QA Tester\", \"company\": \"Fernway Games\", \"location\": \"Leeds\", \"skills\": [\"Jira\"], \"min_experience_years\": 0, \"salary\": \"£24,500 a year\"}",
+ "seconds": 1.44369630003348,
+ "cost": 0.0001504
+}

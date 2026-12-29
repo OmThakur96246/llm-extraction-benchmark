@@ -1,0 +1,430 @@
+{
+ "models": [
+  {
+   "id": "Llama 3.2 1B (local)",
+   "name": "Llama 3.2 1B (local)",
+   "type": "Runs on your laptop"
+  },
+  {
+   "id": "Qwen 2.5 3B (local)",
+   "name": "Qwen 2.5 3B (local)",
+   "type": "Runs on your laptop"
+  },
+  {
+   "id": "Llama 3.2 3B (local)",
+   "name": "Llama 3.2 3B (local)",
+   "type": "Runs on your laptop"
+  },
+  {
+   "id": "claude-haiku-5.5",
+   "name": "claude-haiku-5.5",
+   "type": "API"
+  }
+ ],
+ "posts": [
+  {
+   "id": "p01",
+   "text": "🚀 WE'RE HIRING!! Backend Developer @ Nimbus Cart\n📍 Pune (hybrid, 3 days office)\nMust have: Python, Django, PostgreSQL. Docker = bonus\n2-4 yrs exp\n💰 ₹8-12 LPA\nDM or apply on our site!",
+   "answer": {
+    "role": "Backend Developer",
+    "company": "Nimbus Cart",
+    "location": "Pune",
+    "skills": [
+     "Python",
+     "Django",
+     "PostgreSQL",
+     "Docker"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "₹8-12 LPA"
+   }
+  },
+  {
+   "id": "p02",
+   "text": "Lumen Orchard is looking for a Senior Data Analyst to join our Berlin office. You bring at least five years of experience, strong SQL and Tableau, and you enjoy explaining numbers to people who do not. We offer a competitive salary and 30 days of holiday.",
+   "answer": {
+    "role": "Senior Data Analyst",
+    "company": "Lumen Orchard",
+    "location": "Berlin",
+    "skills": [
+     "SQL",
+     "Tableau"
+    ],
+    "min_experience_years": 5.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p03",
+   "text": "urgent requirement -- react developer -- immediate joiners only\nreactjs, typescript, redux\nexp: 3+ yrs   loc: Remote\nclient name will be shared after screening\nbudget upto 90k per month",
+   "answer": {
+    "role": "react developer",
+    "company": null,
+    "location": "Remote",
+    "skills": [
+     "reactjs",
+     "typescript",
+     "redux"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "upto 90k per month"
+   }
+  },
+  {
+   "id": "p04",
+   "text": "Junior QA Tester\nFernway Games, Leeds\n\nNo professional experience needed - training given. You'll write bug reports in Jira and run test plans on console builds.\nPay: £24,500 a year",
+   "answer": {
+    "role": "Junior QA Tester",
+    "company": "Fernway Games",
+    "location": "Leeds",
+    "skills": [
+     "Jira"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "£24,500 a year"
+   }
+  },
+  {
+   "id": "p05",
+   "text": "My team at Quillstone is growing! We need someone who lives and breathes Kubernetes and Terraform. AWS a plus. Title is flexible, location is flexible, attitude is not. Ping me.",
+   "answer": {
+    "role": null,
+    "company": "Quillstone",
+    "location": null,
+    "skills": [
+     "Kubernetes",
+     "Terraform",
+     "AWS"
+    ],
+    "min_experience_years": null,
+    "salary": null
+   }
+  }
+ ],
+ "predictions": [
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p01",
+   "output": {
+    "role": "Backend Developer",
+    "company": "Nimbus Cart",
+    "location": "Pune",
+    "skills": [
+     "Python",
+     "Django",
+     "PostgreSQL"
+    ],
+    "min_experience_years": 2.0,
+    "salary": null
+   },
+   "seconds": 15.141560500022024,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p02",
+   "output": null,
+   "seconds": 13.186977499863133,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p03",
+   "output": null,
+   "seconds": 17.470095299882814,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p04",
+   "output": null,
+   "seconds": 18.934156000148505,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p05",
+   "output": {
+    "role": "Kubernetes Engineer",
+    "company": "Quillstone",
+    "location": "Remote",
+    "skills": [
+     "Kubernetes",
+     "Terraform",
+     "AWS"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 9.073417899897322,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p01",
+   "output": {
+    "role": "Backend Developer",
+    "company": "Nimbus Cart",
+    "location": "Pune",
+    "skills": [
+     "Python",
+     "Django",
+     "PostgreSQL",
+     "Docker"
+    ],
+    "min_experience_years": 2.0,
+    "salary": null
+   },
+   "seconds": 22.96300799981691,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p02",
+   "output": {
+    "role": "Senior Data Analyst",
+    "company": "Lumen Orchard",
+    "location": "Berlin",
+    "skills": [
+     "SQL",
+     "Tableau"
+    ],
+    "min_experience_years": 5.0,
+    "salary": null
+   },
+   "seconds": 9.814072699984536,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p03",
+   "output": {
+    "role": "React Developer",
+    "company": null,
+    "location": "Remote",
+    "skills": [
+     "reactjs",
+     "typescript",
+     "redux"
+    ],
+    "min_experience_years": 3.5,
+    "salary": "90k per month"
+   },
+   "seconds": 12.74465289991349,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p04",
+   "output": {
+    "role": "Junior QA Tester",
+    "company": "Fernway Games",
+    "location": "Leeds",
+    "skills": null,
+    "min_experience_years": 0.0,
+    "salary": "£24,500 a year"
+   },
+   "seconds": 11.432599100051448,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p05",
+   "output": {
+    "role": null,
+    "company": "Quillstone",
+    "location": "Remote",
+    "skills": [
+     "Kubernetes",
+     "Terraform",
+     "AWS"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 9.57806079997681,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p01",
+   "output": {
+    "role": "Backend Developer",
+    "company": "Nimbus Cart",
+    "location": "Pune",
+    "skills": [
+     "Python",
+     "Django",
+     "PostgreSQL",
+     "Docker"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "₹8-12 LPA"
+   },
+   "seconds": 25.122712400043383,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p02",
+   "output": {
+    "role": "Senior Data Analyst",
+    "company": "Lumen Orchard",
+    "location": "Berlin",
+    "skills": [
+     "SQL",
+     "Tableau"
+    ],
+    "min_experience_years": 5.0,
+    "salary": null
+   },
+   "seconds": 8.466748500009999,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p03",
+   "output": {
+    "role": "React Developer",
+    "company": "null",
+    "location": "Remote",
+    "skills": [
+     "reactjs",
+     "typescript",
+     "redux"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "90k"
+   },
+   "seconds": 8.398431500187144,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p04",
+   "output": {
+    "role": "Junior QA Tester",
+    "company": "Fernway Games",
+    "location": "Leeds",
+    "skills": [
+     "Jira",
+     "console builds"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "£24,500 a year"
+   },
+   "seconds": 10.482331400038674,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p05",
+   "output": {
+    "role": "Kubernetes/Terraform Engineer",
+    "company": "Quillstone",
+    "location": "Remote",
+    "skills": [
+     "Kubernetes",
+     "Terraform",
+     "AWS"
+    ],
+    "min_experience_years": 1.5,
+    "salary": null
+   },
+   "seconds": 9.969233199954033,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p01",
+   "output": {
+    "role": "Backend Developer",
+    "company": "Nimbus Cart",
+    "location": "Pune",
+    "skills": [
+     "Python",
+     "Django",
+     "PostgreSQL",
+     "Docker"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "₹8-12 LPA"
+   },
+   "seconds": 1.7793784998357296,
+   "cost_usd": 0.0001743
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p02",
+   "output": {
+    "role": "Senior Data Analyst",
+    "company": "Lumen Orchard",
+    "location": "Berlin",
+    "skills": [
+     "SQL",
+     "Tableau"
+    ],
+    "min_experience_years": 5.0,
+    "salary": null
+   },
+   "seconds": 1.3155684999655932,
+   "cost_usd": 0.0001308
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p03",
+   "output": {
+    "role": "react developer",
+    "company": null,
+    "location": "Remote",
+    "skills": [
+     "reactjs",
+     "typescript",
+     "redux"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "90k per month"
+   },
+   "seconds": 0.8362120999954641,
+   "cost_usd": 6.98e-05
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p04",
+   "output": {
+    "role": "Junior QA Tester",
+    "company": "Fernway Games",
+    "location": "Leeds",
+    "skills": [
+     "Jira"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "£24,500 a year"
+   },
+   "seconds": 1.44369630003348,
+   "cost_usd": 0.0001504
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p05",
+   "output": {
+    "role": null,
+    "company": "Quillstone",
+    "location": null,
+    "skills": [
+     "Kubernetes",
+     "Terraform",
+     "AWS"
+    ],
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 1.2375737999100238,
+   "cost_usd": 0.0001189
+  }
+ ],
+ "skipped": {
+  "Claude Haiku 5.5": "Your key works, but Anthropic rejected the proxy's own key. The proxy's owner must fix it",
+  "Claude Opus 5.6": "Your key works, but Anthropic rejected the proxy's own key. The proxy's owner must fix it"
+ }
+}

@@ -1,6 +1,6 @@
 # LLM Extraction Benchmark
 
-Turns messy job posts into clean JSON with 3 different models, then measures which one is good enough for the price.
+Turns messy job posts into clean JSON with 5 different models (3 free local ones and 2 paid Claude ones), then measures which one is good enough for the price.
 
 ## Results
 
@@ -23,10 +23,10 @@ flowchart LR
 ```powershell
 python -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
-ollama pull llama3.2:3b
+ollama pull llama3.2:1b; ollama pull qwen2.5:3b; ollama pull llama3.2:3b
 ```
 
-The two Claude models are called through a LiteLLM proxy. Copy `.env.example` to `.env` and add the proxy URL and key. Then list the models your key can use, and put those names after `litellm_proxy/` in `MODELS` in `src/run.py`:
+The two Claude models work with either a Claude API key or a LiteLLM proxy. Copy `.env.example` to `.env` and fill in one of them, or enter it on the web page under **AI models**. For a proxy, list the models your key can use, and put those names after `litellm_proxy/` in `MODELS` in `src/models.py`:
 
 ```powershell
 .venv\Scripts\python src\list_models.py
@@ -39,7 +39,21 @@ The two Claude models are called through a LiteLLM proxy. Copy `.env.example` to
 .venv\Scripts\python -m pytest
 ```
 
-A model with no key or no server is skipped (even if its replies are saved), and the run is reported as incomplete. Every reply is saved in `results/cache`, so rerunning is free. Delete that folder to measure again. Change models in `MODELS` in `src/run.py`.
+## Web page
+
+```powershell
+.venv\Scripts\python src\app.py
+```
+
+This opens http://localhost:8765, reachable only from your own computer. You can rank the models, weigh accuracy against cost, read every mistake in its post, play against the models, and write correct answers (saved to `data/answers.jsonl`).
+
+Under **AI models** you can add models from OpenRouter, OpenAI, Google Gemini, Groq, Mistral, DeepSeek, Together AI, xAI, a LiteLLM proxy or any OpenAI-style URL, test it on one post, and run the benchmark. Added models and their API keys are saved as plain text in `custom_models.json`, which Git ignores. Do not share that file.
+
+The page is in `ui/llm-extraction-benchmark-ui`. It scores the outputs itself, with the same rules as `src/score.py`. It adds one number the table does not have: overall fields correct, the average over all six fields with skills scored by F1.
+
+## Notes on running
+
+A model with no key or no server is skipped (even if its replies are saved), and the run is reported as incomplete. Every reply is saved in `results/cache`, so rerunning is free. Delete that folder to measure again. To change models, use **AI models** on the web page or edit `MODELS` in `src/models.py`.
 
 ## Labelling rules
 
@@ -75,5 +89,6 @@ To write after reading `results/mistakes.csv`.
 - 30 posts can show large differences between models, not small ones: one post is 3.3 points.
 - The posts are made up and written by an AI model (Claude), so they may be easier than real ones, and may favour the Claude models.
 - Exact match is strict: "Remote" and "Remote (Americas)" count as different.
-- The first local call includes loading the model, which raises its average time slightly.
+- The first call to each local model includes loading it, which raises its average time slightly.
+- Local speed depends on the computer. These models ran on a laptop CPU.
 - Next: add real public posts with personal details removed.

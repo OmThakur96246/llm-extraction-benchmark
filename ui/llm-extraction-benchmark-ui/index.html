@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>LLM extraction benchmark</title>
+<meta name="claude:search" content="A results page for a benchmark that turns messy job posts into structured JSON with several language models. Sort models, set a monthly volume and accuracy limit on a live cost chart, click through each kind of mistake, highlight evidence in the text, and play a round against the models. Loads a results.json file. Also known as a model leaderboard or eval viewer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<div class="in" id="top">
+ <header><div><b>LLM extraction benchmark</b><br><small class="mute" id="src">Sample data, not real results</small></div>
+ <nav aria-label="Sections"><a href="#top">Results</a><a href="#models" id="mlink" hidden>AI models</a><a href="#game">Play</a><a href="#read">Posts</a><a href="#write" id="wlink" hidden>Write answers</a></nav>
+ <div class="acts"><button id="theme" type="button">Dark mode</button><label class="btn">Load results.json<input class="sr" id="file" type="file" accept=".json,application/json"></label></div></header>
+ <div id="msg" role="alert"></div>
+ <h1 id="find">Which model reads job posts best?</h1>
+ <div id="notes"></div>
+ <table id="lead" style="margin-top:32px"><thead></thead><tbody></tbody></table>
+ <div id="choose"><div>
+  <label for="tol">Accuracy you can give up to save money: <b id="tolv"></b></label><input id="tol" type="range" min="0" max="30" value="5">
+  <label for="vol">Job posts you process each month</label><input id="vol" type="number" min="1" max="1000000000" value="50000" inputmode="numeric">
+  <p id="verdict" aria-live="polite"></p></div>
+ <figure><figcaption>Accuracy against <select id="ax" aria-label="Compare accuracy against"><option value="cost">monthly cost</option><option value="sec">seconds per post</option></select></figcaption><div id="plot"><svg id="sc" role="group" aria-label="Scatter chart of models"></svg><div id="tip" hidden></div></div><small class="mute">The shaded area is the accuracy you accept. Select a dot to see that model's mistakes.</small></figure></div>
+</div>
+
+<div class="white"><div class="in" id="mid">
+ <section><h2>Where each model slips</h2><p class="mute">Percent correct by field. Stronger red means more mistakes. Select a cell to read them.</p>
+ <div style="overflow-x:auto"><table id="heat" style="margin-top:16px"><thead></thead><tbody></tbody></table></div></section>
+ <section><h2>What kind of mistakes</h2><p class="mute">Number of fields affected. Select a bar to read them. Skills count as wrong unless the whole list matches.</p><div id="errs"></div></section>
+</div></div>
+
+<div id="models" hidden><div class="in">
+ <h2>AI models</h2><p class="mute">Add any model you have a URL and key for, test it, then run the benchmark to compare it with the others.</p>
+ <div id="mwrap"><section><h3>Models to compare</h3><ul id="mlist"></ul>
+  <button type="button" id="mrun" class="btn">Run benchmark</button> <button type="button" id="mstop" hidden>Stop</button>
+  <p class="mute" id="mnote"></p>
+  <div id="mprog" hidden><p id="mnow" role="status"></p><div class="meter"><i></i></div></div><p id="mrunerr" role="alert"></p><details id="mlogs" hidden><summary>Show full log</summary><pre id="mlog" tabindex="0"></pre></details></section>
+ <div id="mpanel"><h3>Connect a model</h3>
+ <div class="kform" id="mkind"><div><label for="mprov">Provider</label><small class="mute">Where your API key comes from.</small><select id="mprov"><option value="">LiteLLM</option><option value="claude">Claude (Anthropic)</option><option value="other">Other (any OpenAI-style URL)</option></select></div>
+  <p id="mget" hidden><a target="_blank" rel="noopener"></a></p></div>
+ <form id="cform" class="kform" autocomplete="off" hidden>
+  <p>One key connects both <b>Claude Haiku 5.5</b> and <b>Claude Opus 5.6</b> directly, without LiteLLM.</p>
+  <p id="chave" hidden>A Claude key is saved and in use. <button type="button" id="cremove">Remove it and go back to LiteLLM</button></p>
+  <div><label for="c-key">Claude API key</label><small class="mute" id="ch-key">Saved only on this computer, in the .env file Git ignores.</small><span class="row"><input id="c-key" type="password" autocomplete="new-password" spellcheck="false" placeholder="sk-ant-…" aria-describedby="ch-key"><button type="button" id="cshow" aria-pressed="false">Show</button></span></div>
+  <div class="acts"><button type="button" id="ctest">Test both models</button><button type="submit" id="csave" class="btn">Save and use this key</button></div>
+  <div id="cres" class="res" role="status"></div></form>
+ <form id="mform" class="kform" autocomplete="off">
+  <div id="murl"><label for="m-url" id="ml-url">LiteLLM URL</label><small class="mute" id="mh-url"></small><input id="m-url" type="url" placeholder="https://your-litellm-url" aria-describedby="mh-url"></div>
+  <div><label for="m-key">API key</label><small class="mute" id="mh-key">Saved only on this computer, in a file Git ignores.</small><span class="row"><input id="m-key" type="password" autocomplete="new-password" spellcheck="false" aria-describedby="mh-key"><button type="button" id="mshow" aria-pressed="false">Show</button></span>
+   <button type="button" id="mfind">Test key and load models</button><p id="mfound" role="status"></p></div>
+  <div><label for="m-model">Model name</label><small class="mute" id="mh-model">Test your key to choose from a list, or type the exact name.</small><input id="mfilter" type="search" placeholder="Filter this list" aria-label="Filter the model list" hidden><select id="mpick" aria-label="Choose a model" hidden></select><input id="m-model" placeholder="openai/model-name" aria-describedby="mh-model"></div>
+  <div><label for="m-name">Name to show</label><small class="mute" id="mh-name">How it appears in the results.</small><input id="m-name" maxlength="40" aria-describedby="mh-name"></div>
+  <div class="acts"><button type="button" id="mtest">Test model</button><button type="submit" id="madd" class="btn">Add model</button></div>
+  <div id="mres" class="res" role="status"></div></form></div></div>
+</div></div>
+
+<div id="game"><div class="in">
+ <h2>Can you beat the models?</h2><p>Read the post and fill in the fields. Leave a field empty if the post doesn't state it.</p>
+ <div id="gwrap"><div><p id="gpost"></p><div id="gbars" aria-live="polite"></div></div>
+ <form id="gform" autocomplete="off"><div id="gfields"></div><div id="gbtn"><button type="submit" id="gcheck">Check my answers</button><button type="button" id="gnext">Skip post</button></div></form></div>
+</div></div>
+
+<div class="in" id="read"><h2>Read the posts</h2><p class="mute">Compare the original text, your correct answer and what each model returned. Point at or select a field to find it in the text. Left and right arrow keys change post.</p>
+ <div id="filters"><label>Search posts<input id="fq" type="search" placeholder="Python, Pune…"></label><label>Model<select id="fm"></select></label><label>Field<select id="ff"></select></label><label>Show<select id="fe"><option value="">All posts</option><option value="any">Any mistake</option><option value="wrong">Wrong value</option><option value="missing">Missed value</option><option value="invented">Invented value</option><option value="invalid">Invalid JSON</option></select></label></div>
+ <div id="view"><div id="list"></div><div id="post"></div></div>
+</div>
+
+<div class="white" id="write" hidden><div class="in">
+ <h2>Write the correct answers</h2><p class="mute">Models are graded against what you enter here, so read each post yourself. Copy the words exactly, and leave a field empty if the post doesn't state it.</p>
+ <p id="wcount"></p><div id="wmeter"><i></i></div>
+ <div id="wwrap"><div id="wlist"></div>
+ <div><b id="wname"></b><p class="mute"><small>Click a field, then select text here to copy it in.</small></p><p id="wpost"></p></div>
+ <form id="wform" autocomplete="off"><div id="wfields"></div><button type="submit" id="wsave" class="btn">Save and go to next</button><p id="wmsg" role="alert"></p></form></div>
+</div></div>
+
+<div><div class="in" id="how">
+ <section><h2>How scoring works</h2><ul><li>Role, company, location, salary and experience must match your answer. Capitals and extra spaces are ignored.</li><li>Skills are scored with F1, which balances skills missed against skills added.</li><li>If a post doesn't state something, the right answer is <code>null</code>. Any other value counts as invented, and so does text that isn't in the post.</li><li>Invalid JSON scores zero on all six fields.</li><li>Cost is API cost only. A local model still uses your electricity and hardware.</li></ul></section>
+ <section><h2>Use your own results</h2><p><code>src/run.py</code> writes this file and the page loads it by itself. To see another run, load its file or drop it anywhere on this page. It stays in your browser.</p><pre id="fmt" tabindex="0"></pre><button id="copy">Copy format</button></section>
+</div></div>
+
+<script src="script.js"></script>
+</body></html>

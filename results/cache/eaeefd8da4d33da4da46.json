@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\"role\": \"Backend Developer\", \"company\": \"Nimbus Cart\", \"location\": \"Pune\", \"skills\": [\"Python\", \"Django\", \"PostgreSQL\"], \"min_experience_years\": 2, \"salary\": null}",
+ "seconds": 15.141560500022024,
+ "cost": 0.0
+}

@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": null, \"company\": \"Quillstone\", \"location\": null, \"skills\": [\"Kubernetes\", \"Terraform\", \"AWS\"], \"min_experience_years\": null, \"salary\": null}",
+ "seconds": 1.2375737999100238,
+ "cost": 0.0001189
+}

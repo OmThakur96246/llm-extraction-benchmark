@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"React Developer\",\n  \"company\": null,\n  \"location\": \"Remote\",\n  \"skills\": [\"reactjs\", \"typescript\", \"redux\"],\n  \"min_experience_years\": 3.5,\n  \"salary\": \"90k per month\"\n}",
+ "seconds": 12.74465289991349,
+ "cost": 0.0
+}

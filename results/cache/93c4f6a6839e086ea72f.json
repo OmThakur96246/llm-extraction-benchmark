@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"react developer\", \"company\": null, \"location\": \"Remote\", \"skills\": [\"reactjs\", \"typescript\", \"redux\"], \"min_experience_years\": 3, \"salary\": \"90k per month\"}",
+ "seconds": 0.8362120999954641,
+ "cost": 6.98e-05
+}

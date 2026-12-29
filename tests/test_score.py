@@ -37,6 +37,15 @@ def test_mistake_types(fields, kind, invented):
     assert s["invented"] == invented
 
 
+def test_empty_text_means_not_stated():
+    assert score_post(change(salary=" ", skills=["Python", "SQL", ""]), ANSWER, POST)["mistakes"] == []
+
+
+def test_skills_are_invented_when_the_answer_has_none():
+    s = score_post(ANSWER, change(skills=None), POST)
+    assert (s["invented"], s["fp"]) == (2, 2)
+
+
 def test_invalid_json_counts_every_field_wrong():
     s = score_post(None, ANSWER, POST)
     assert not any(s["correct"].values())

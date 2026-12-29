@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Senior Data Analyst\", \"company\": \"Lumen Orchard\", \"location\": \"Berlin\", \"skills\": [\"SQL\", \"Tableau\"], \"min_experience_years\": 5, \"salary\": null}",
+ "seconds": 1.3155684999655932,
+ "cost": 0.0001308
+}

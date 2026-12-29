@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Junior QA Tester\",\n \"company\": \"Fernway Games\",\n \"location\": \"Leeds\",\n \"skills\": [\"bug reporting\", \"test planning\", \"jira\"],\n \"min_experience_years\": 0,\n \"salary\": null,\n \"min_salary_period\": null\n}",
+ "seconds": 9.80710730003193,
+ "cost": 0.0
+}
