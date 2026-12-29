@@ -8,6 +8,22 @@ Not published yet. Label the posts, run the benchmark, then paste the numbers fr
 
 <!-- After the full run, add: the results table, results/accuracy.png, and a demo GIF. -->
 
+## Screenshots
+
+These show an early test on 5 of the 30 posts, so the scores are not final.
+
+**Results:** models ranked by accuracy, with speed, cost and invented values.
+
+![Ranking of four models by fields correct, with a chart of accuracy against monthly cost](docs/results.png)
+
+**Read the posts:** each model's answer next to the correct one. Here three models invented a location the post never gives.
+
+![One job post with the correct answer and four models' answers, invented values marked in red](docs/compare.png)
+
+**AI models:** connect a model with an API key, test it, then run the benchmark.
+
+![List of models to compare beside a form to connect a new model, with OpenRouter selected](docs/ai-models.png)
+
 ## How it works
 
 ```mermaid
