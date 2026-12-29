@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"SAP FICO Consultant\",\n  \"company\": null,\n  \"location\": \"Hyderabad / Chennai\",\n  \"skills\": [\"SAP FICO\", \"S/4HANA\", \"ABAP debugging\"],\n  \"min_experience_years\": 6.5,\n  \"salary\": null\n}",
+ "seconds": 11.997697100043297,
+ "cost": 0.0
+}

@@ -1,16 +1,23 @@
 # LLM Extraction Benchmark
 
-Turns messy job posts into clean JSON with 5 different models (3 free local ones and 2 paid Claude ones), then measures which one is good enough for the price.
+Turns messy job posts into clean JSON with free local models and paid cloud models, then measures which one is good enough for the price.
 
 ## Results
 
-Not published yet. Label the posts, run the benchmark, then paste the numbers from `results/results.csv` here.
+30 made-up job posts, run in December 2026. **Claude Haiku 5.5 was the most accurate and fastest, for about $0.21 per 1,000 posts.** Llama 3.2 3B was the best free model.
 
-<!-- After the full run, add: the results table, results/accuracy.png, and a demo GIF. -->
+| Model | Fields correct | Valid JSON | Invented values | Seconds per post | USD per 1,000 posts |
+|---|---|---|---|---|---|
+| Claude Haiku 5.5 | **95.1%** | 100% | **0** | **2.1** | 0.21 |
+| Llama 3.2 3B (local) | 82.7% | 100% | 18 | 10.7 | 0 |
+| Qwen 2.5 3B (local) | 75.2% | 100% | 14 | 12.2 | 0 |
+| Llama 3.2 1B (local) | 27.2% | 43.3% | 12 | 12.6 | 0 |
+
+![Bar chart of the score per field for the four models](results/accuracy.png)
+
+The correct answers were written by an AI model (Claude), not by a person, so read [the limitations](#limitations-and-next-steps) before relying on these scores. Claude Opus 5.6 is set up but not tested yet. Scores per field are in `results/results.csv`.
 
 ## Screenshots
-
-These show an early test on 5 of the 30 posts, so the scores are not final.
 
 **Results:** models ranked by accuracy, with speed, cost and invented values.
 
@@ -98,13 +105,18 @@ If you change a rule, change the prompt in `src/extract.py` to match, or models 
 
 ## What failed and why
 
-To write after reading `results/mistakes.csv`.
+- **The smallest model could not keep to the format.** Llama 3.2 1B gave invalid JSON for 17 of 30 posts, even after a second try. That explains most of its low score.
+- **Local models filled gaps instead of answering `null`.** One post says only "location is flexible", and all three local models answered "Remote". Another names no company, just "a reputed firm", and both 3B models returned that as the company.
+- **Salary was the hardest field for the 3B models.** Qwen 2.5 3B left out 8 salaries that were in the post. Both 3B models also added extras the prompt excludes, such as "AUD 110k + 15.4% super".
+- **Two numbers in one post caused mix-ups.** For "8+ years in software, 5+ of them on iOS", Qwen 2.5 3B answered 5 instead of 8.
+- **Claude Haiku 5.5's misses were mostly about wording.** It kept "HTML/CSS" as one skill and dropped "max" from "18 lpa max". It also answered `null`, not 0, for two posts that accept any experience.
 
 ## Limitations and next steps
 
 - 30 posts can show large differences between models, not small ones: one post is 3.3 points.
-- The posts are made up and written by an AI model (Claude), so they may be easier than real ones, and may favour the Claude models.
+- The posts and the correct answers were both written by an AI model (Claude), and no person has checked the answers yet. This may favour Claude Haiku 5.5, and the posts may be easier than real ones.
+- Some answers are judgement calls, such as 0 years for "apply whatever your experience", or "HTML" and "CSS" as two skills. Another labeller could decide differently.
 - Exact match is strict: "Remote" and "Remote (Americas)" count as different.
 - The first call to each local model includes loading it, which raises its average time slightly.
 - Local speed depends on the computer. These models ran on a laptop CPU.
-- Next: add real public posts with personal details removed.
+- Next: have a person check every answer, test Claude Opus 5.6, and add real public posts with personal details removed.

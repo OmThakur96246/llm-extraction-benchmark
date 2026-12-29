@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": null, \"company\": \"Brightpan\", \"location\": null, \"skills\": [], \"min_experience_years\": null, \"salary\": null}",
+ "seconds": 1.3245600999798626,
+ "cost": 5.81e-05
+}

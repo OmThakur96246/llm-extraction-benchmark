@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"data scientist\", \"company\": \"Pebble Weather\", \"location\": \"Oslo\", \"skills\": [\"Python\", \"scikit-learn\", \"Airflow\", \"Bayesian stats\"], \"min_experience_years\": null, \"salary\": null}",
+ "seconds": 1.4827306000515819,
+ "cost": 0.0001754
+}

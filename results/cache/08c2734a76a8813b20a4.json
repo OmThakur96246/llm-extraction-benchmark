@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Accounts Executive\", \"company\": null, \"location\": \"Nagpur\", \"skills\": [\"Tally ERP\", \"GST filing\", \"MS Excel\"], \"min_experience_years\": 0, \"salary\": \"15000-18000 per month\"}",
+ "seconds": 2.449357599951327,
+ "cost": 0.0002601
+}

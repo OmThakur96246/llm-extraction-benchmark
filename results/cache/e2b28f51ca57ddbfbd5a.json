@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Intern\",\n \"company\": \"Vectorleaf AI\",\n \"location\": \"Kochi\",\n \"skills\": [\"OpenCV\", \"Python\", \"PyTorch\"],\n \"min_experience_years\": 0,\n \"salary\": {\n  \"amount\": null,\n  \"currency\": \"\",\n  \"period\": \"\"\n }",
+ "seconds": 7.161453000037,
+ "cost": 0.0
+}

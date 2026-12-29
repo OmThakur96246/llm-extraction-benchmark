@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Content Writer\",\n \"company\": \"hiring company\",\n \"location\": \"Remote\",\n \"skills\": [\"SEO\", \"WordPress\"],\n \"min_experience_years\": 1,\n \"salary\": null\n}",
+ "seconds": 4.5084858001209795,
+ "cost": 0.0
+}

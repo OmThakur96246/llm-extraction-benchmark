@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Head Chef\", \"company\": \"The Copper Ladle\", \"location\": \"Bristol\", \"skills\": [\"level 3 food hygiene\"], \"min_experience_years\": null, \"salary\": \"£38k\"}",
+ "seconds": 2.8940524000208825,
+ "cost": 0.0003003
+}

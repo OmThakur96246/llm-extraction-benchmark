@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"Systems Engineer\", \"company\": \"Mossgate\", \"location\": \"Remote\", \"skills\": [\"Rust\", \"customer service\"], \"min_experience_years\": 0, \"salary\": \"$140K–$180K\"}",
+ "seconds": 9.198349499842152,
+ "cost": 0.0
+}

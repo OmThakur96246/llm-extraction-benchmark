@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"java dev\", \"company\": \"Trellis Softworks\", \"location\": \"noida\", \"skills\": [\"java\", \"spring boot\", \"microservices\", \"mysql\"], \"min_experience_years\": 4, \"salary\": \"18 lpa\"}",
+ "seconds": 2.2302005998790264,
+ "cost": 0.0002518
+}

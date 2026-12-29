@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Flutter Dev\",\n \"company\": \"Zestlane Technologies\",\n \"location\": \"Bengaluru, WFO\",\n \"skills\": [\"Flutter\", \"Firebase\", \"REST APIs\"],\n \"min_experience_years\": 1,\n \"salary\": null,\n \"min_salary_period\": null\n}",
+ "seconds": 7.019525500014424,
+ "cost": 0.0
+}

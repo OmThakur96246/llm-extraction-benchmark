@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Salesforce Developer\",\n \"company\": \"Cloudberry Systems\",\n \"location\": \"Ahmedabad\",\n \"skills\": [\"Apex\", \"LWC\", \"SOQL\"],\n \"min_experience_years\": 3,\n \"salary\": {\n  \"amount\": \"$20,000\",\n  \"currency\": \"USD\"\n }",
+ "seconds": 6.832194699905813,
+ "cost": 0.0
+}

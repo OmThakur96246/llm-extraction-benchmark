@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Accounts Executive\",\n \"company\": \"Hiring: Accounts Executive (Female/Male) for a reputed firm in Nagpur.\",\n \"location\": \"Nagpur, India\",\n \"skills\": [\"Tally ERP\", \"GST filing\", \"MS Excel\"],\n \"min_experience_years\": 0,\n \"salary\": null,\n \"min_salary_period\": \"per month\"\n}",
+ "seconds": 9.545422299997881,
+ "cost": 0.0
+}

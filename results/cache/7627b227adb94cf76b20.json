@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"Accounts Executive\", \"company\": \"reputed firm in Nagpur\", \"location\": \"Nagpur\", \"skills\": [\"Tally ERP\", \"GST filing\", \"MS Excel\"], \"min_experience_years\": null, \"salary\": \"15000-18000 per month\"}",
+ "seconds": 9.99361959984526,
+ "cost": 0.0
+}

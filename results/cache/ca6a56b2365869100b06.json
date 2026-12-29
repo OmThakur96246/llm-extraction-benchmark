@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "```json\n{\"role\": \"Platform Engineer\", \"company\": \"Cobalt Finch\", \"location\": \"Denver\", \"skills\": [\"Go\", \"Kafka\", \"gRPC\"], \"min_experience_years\": 5, \"salary\": \"$170k\"}\n```",
+ "seconds": 2.508363600121811,
+ "cost": 0.0002518
+}

@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n    \"role\": \"Intern - Computer Vision\",\n    \"company\": \"Vectorleaf AI\",\n    \"location\": \"Kochi\",\n    \"skills\": [\"OpenCV\", \"Python\", \"some PyTorch\"],\n    \"min_experience_years\": 0,\n    \"salary\": null\n}",
+ "seconds": 10.326078199781477,
+ "cost": 0.0
+}

@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n  \"role\": \"Product Designer\",\n  \"company\": \"Halcyon Health\",\n  \"location\": \"Remote, EU time zones\",\n  \"skills\": [\"Figma expert\", \"Design systems knowledge\", \"Basic HTML/CSS\"],\n  \"min_experience_years\": 1,\n  \"salary\": null\n}",
+ "seconds": 6.740101000061259,
+ "cost": 0.0
+}

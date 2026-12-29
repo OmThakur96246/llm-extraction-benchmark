@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n  \"role\": \"bookkeeper\",\n  \"company\": \"Dunmore Timber\",\n  \"location\": \"Galway\",\n  \"skills\": [\"Xero\", \"bookkeeping\"],\n  \"min_experience_years\": 1,\n  \"salary\": {\n    \"amount\": null,\n    \"currency\": \"€\",\n    \"period\": null\n  }\n}",
+ "seconds": 8.267145100049675,
+ "cost": 0.0
+}

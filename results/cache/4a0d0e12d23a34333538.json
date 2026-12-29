@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Warehouse Operative\", \"company\": \"Driftwood Supply Co\", \"location\": \"Rotterdam\", \"skills\": [\"Forklift licence (reach truck)\"], \"min_experience_years\": 1, \"salary\": \"EUR 16.40 p/h\"}",
+ "seconds": 3.142680099932477,
+ "cost": 0.0003517
+}

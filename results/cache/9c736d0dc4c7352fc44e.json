@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"rockstars and ninjas\", \"company\": \"Brightpan\", \"location\": \"Remote\", \"skills\": [\"ping pong\"], \"min_experience_years\": null, \"salary\": null}",
+ "seconds": 7.241583100054413,
+ "cost": 0.0
+}

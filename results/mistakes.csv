@@ -7,16 +7,176 @@ Llama 3.2 1B (local),p04,all,valid JSON,,invalid_json
 Llama 3.2 1B (local),p05,role,,Kubernetes Engineer,invented
 Llama 3.2 1B (local),p05,location,,Remote,invented
 Llama 3.2 1B (local),p05,min_experience_years,,1.0,invented
+Llama 3.2 1B (local),p06,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p07,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p08,location,Remote,"Remote, EU time zones",wrong
+Llama 3.2 1B (local),p08,min_experience_years,,1.0,invented
+Llama 3.2 1B (local),p08,salary,€400/day,,missed
+Llama 3.2 1B (local),p08,skills,,basic html/css,wrong
+Llama 3.2 1B (local),p08,skills,,design systems knowledge,invented
+Llama 3.2 1B (local),p08,skills,,figma expert,wrong
+Llama 3.2 1B (local),p08,skills,css,,missed
+Llama 3.2 1B (local),p08,skills,design systems,,missed
+Llama 3.2 1B (local),p08,skills,figma,,missed
+Llama 3.2 1B (local),p08,skills,html,,missed
+Llama 3.2 1B (local),p09,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p10,min_experience_years,3.0,1.0,wrong
+Llama 3.2 1B (local),p10,salary,65.000 - 75.000 € brutto/Jahr,,missed
+Llama 3.2 1B (local),p11,salary,Hourly rate $32-$38,,missed
+Llama 3.2 1B (local),p11,skills,,litigation support,wrong
+Llama 3.2 1B (local),p12,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p13,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p14,min_experience_years,,1.0,invented
+Llama 3.2 1B (local),p14,salary,£38k,,missed
+Llama 3.2 1B (local),p14,skills,,run a kitchen,wrong
+Llama 3.2 1B (local),p15,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p16,location,Gurugram,"Gurugram, Sector 44",wrong
+Llama 3.2 1B (local),p16,min_experience_years,0.0,0.5,wrong
+Llama 3.2 1B (local),p16,salary,3.2 LPA,,missed
+Llama 3.2 1B (local),p16,skills,,fluent english & hindi,wrong
+Llama 3.2 1B (local),p16,skills,,night shifts ok,wrong
+Llama 3.2 1B (local),p16,skills,,zendesk or freshdesk,wrong
+Llama 3.2 1B (local),p16,skills,english,,missed
+Llama 3.2 1B (local),p16,skills,freshdesk,,missed
+Llama 3.2 1B (local),p16,skills,hindi,,missed
+Llama 3.2 1B (local),p16,skills,zendesk,,missed
+Llama 3.2 1B (local),p17,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p18,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p19,min_experience_years,0.0,1.0,wrong
+Llama 3.2 1B (local),p19,skills,bayesian stats,,missed
+Llama 3.2 1B (local),p20,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p21,company,Junebug Pay,Junebug Pay (YC-backed),wrong
+Llama 3.2 1B (local),p21,min_experience_years,8.0,1.0,wrong
+Llama 3.2 1B (local),p21,salary,"$210,000–$245,000",,missed
+Llama 3.2 1B (local),p22,company,,hiring company,invented
+Llama 3.2 1B (local),p22,location,Work from home,Remote,invented
+Llama 3.2 1B (local),p22,min_experience_years,,1.0,invented
+Llama 3.2 1B (local),p22,salary,Rs 0.60 per word,,missed
+Llama 3.2 1B (local),p23,company,Aster Valley Hospital,"Aster Valley Hospital, Nairobi",wrong
+Llama 3.2 1B (local),p23,skills,,post-registration experience,invented
+Llama 3.2 1B (local),p23,skills,,practising licence,invented
+Llama 3.2 1B (local),p24,salary,18 lpa max,,missed
+Llama 3.2 1B (local),p25,skills,,life cycle email,invented
+Llama 3.2 1B (local),p25,skills,lifecycle email,,missed
+Llama 3.2 1B (local),p26,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p27,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p28,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p29,all,valid JSON,,invalid_json
+Llama 3.2 1B (local),p30,all,valid JSON,,invalid_json
 Qwen 2.5 3B (local),p01,salary,₹8-12 LPA,,missed
 Qwen 2.5 3B (local),p03,min_experience_years,3.0,3.5,wrong
 Qwen 2.5 3B (local),p03,salary,upto 90k per month,90k per month,wrong
 Qwen 2.5 3B (local),p04,skills,jira,,missed
 Qwen 2.5 3B (local),p05,location,,Remote,invented
 Qwen 2.5 3B (local),p05,min_experience_years,,0.0,invented
+Qwen 2.5 3B (local),p06,salary,"$165,000 - $190,000",,missed
+Qwen 2.5 3B (local),p07,company,,a reputed firm,invented
+Qwen 2.5 3B (local),p07,min_experience_years,0.0,,missed
+Qwen 2.5 3B (local),p08,location,Remote,"Remote, EU time zones",wrong
+Qwen 2.5 3B (local),p08,min_experience_years,,0.0,invented
+Qwen 2.5 3B (local),p08,salary,€400/day,,missed
+Qwen 2.5 3B (local),p08,skills,,figma expert,wrong
+Qwen 2.5 3B (local),p08,skills,,shipped at least two mobile apps,wrong
+Qwen 2.5 3B (local),p08,skills,css,,missed
+Qwen 2.5 3B (local),p08,skills,design systems,,missed
+Qwen 2.5 3B (local),p08,skills,figma,,missed
+Qwen 2.5 3B (local),p08,skills,html,,missed
+Qwen 2.5 3B (local),p11,salary,Hourly rate $32-$38,$32-$38 per hour,invented
+Qwen 2.5 3B (local),p12,role,Platform Engineer,"Platform Engineer, Cobalt Finch",wrong
+Qwen 2.5 3B (local),p12,salary,$170k,$170k base,wrong
+Qwen 2.5 3B (local),p13,role,Flutter dev,Flutter Developer,invented
+Qwen 2.5 3B (local),p13,skills,flutter,,missed
+Qwen 2.5 3B (local),p14,min_experience_years,,0.0,invented
+Qwen 2.5 3B (local),p14,salary,£38k,£38k plus tips,wrong
+Qwen 2.5 3B (local),p14,skills,level 3 food hygiene,,missed
+Qwen 2.5 3B (local),p15,salary,"CAD 105,000 to 125,000",,missed
+Qwen 2.5 3B (local),p16,location,Gurugram,"Gurugram, Sector 44",wrong
+Qwen 2.5 3B (local),p16,salary,3.2 LPA,,missed
+Qwen 2.5 3B (local),p16,skills,,fluent english,wrong
+Qwen 2.5 3B (local),p16,skills,english,,missed
+Qwen 2.5 3B (local),p17,location,Remote,Remote (Americas),wrong
+Qwen 2.5 3B (local),p17,min_experience_years,0.0,,missed
+Qwen 2.5 3B (local),p17,skills,,clean rust,wrong
+Qwen 2.5 3B (local),p17,skills,,customer communication,invented
+Qwen 2.5 3B (local),p17,skills,rust,,missed
+Qwen 2.5 3B (local),p18,min_experience_years,6.0,6.5,wrong
+Qwen 2.5 3B (local),p19,min_experience_years,0.0,,missed
+Qwen 2.5 3B (local),p19,skills,bayesian stats,,missed
+Qwen 2.5 3B (local),p20,role,Warehouse Operative,Warehouse Operative - Nights,wrong
+Qwen 2.5 3B (local),p20,salary,EUR 16.40 p/h,EUR 16.40 p/h incl. night allowance,wrong
+Qwen 2.5 3B (local),p20,skills,forklift licence,,missed
+Qwen 2.5 3B (local),p21,company,Junebug Pay,Junebug Pay (YC-backed),wrong
+Qwen 2.5 3B (local),p21,min_experience_years,8.0,5.0,wrong
+Qwen 2.5 3B (local),p21,skills,,uiviewkit,invented
+Qwen 2.5 3B (local),p21,skills,swiftui,,missed
+Qwen 2.5 3B (local),p22,location,Work from home,Remote,invented
+Qwen 2.5 3B (local),p22,min_experience_years,,0.0,invented
+Qwen 2.5 3B (local),p22,salary,Rs 0.60 per word,,missed
+Qwen 2.5 3B (local),p24,role,java dev,Java Dev / Spring Boot / Microservices / MySQL,wrong
+Qwen 2.5 3B (local),p25,skills,,lifecycle email (using hubspot),invented
+Qwen 2.5 3B (local),p25,skills,hubspot,,missed
+Qwen 2.5 3B (local),p25,skills,lifecycle email,,missed
+Qwen 2.5 3B (local),p26,company,,a confidential client,invented
+Qwen 2.5 3B (local),p26,salary,AUD 110k,AUD 110k + 15.4% super,wrong
+Qwen 2.5 3B (local),p27,salary,"₹25,000/month",,missed
+Qwen 2.5 3B (local),p27,skills,,some pytorch,wrong
+Qwen 2.5 3B (local),p27,skills,pytorch,,missed
+Qwen 2.5 3B (local),p28,role,bookkeeper,part-time bookkeeper,wrong
+Qwen 2.5 3B (local),p28,min_experience_years,,0.0,invented
+Qwen 2.5 3B (local),p28,salary,€18-20 an hour,,missed
 Llama 3.2 3B (local),p03,company,,null,invented
 Llama 3.2 3B (local),p03,salary,upto 90k per month,90k,wrong
 Llama 3.2 3B (local),p04,skills,,console builds,wrong
 Llama 3.2 3B (local),p05,role,,Kubernetes/Terraform Engineer,invented
 Llama 3.2 3B (local),p05,location,,Remote,invented
 Llama 3.2 3B (local),p05,min_experience_years,,1.5,invented
+Llama 3.2 3B (local),p07,company,,reputed firm in Nagpur,invented
+Llama 3.2 3B (local),p07,min_experience_years,0.0,,missed
+Llama 3.2 3B (local),p08,min_experience_years,,1.5,invented
+Llama 3.2 3B (local),p08,salary,€400/day,,missed
+Llama 3.2 3B (local),p08,skills,,html/css,wrong
+Llama 3.2 3B (local),p08,skills,css,,missed
+Llama 3.2 3B (local),p08,skills,html,,missed
+Llama 3.2 3B (local),p09,role,,rockstars and ninjas,invented
+Llama 3.2 3B (local),p09,location,,Remote,invented
+Llama 3.2 3B (local),p09,skills,,ping pong,invented
+Llama 3.2 3B (local),p10,salary,65.000 - 75.000 € brutto/Jahr,65.000 - 75.000 €/Jahr,invented
+Llama 3.2 3B (local),p11,salary,Hourly rate $32-$38,$32-$38,wrong
+Llama 3.2 3B (local),p14,min_experience_years,,1.0,invented
+Llama 3.2 3B (local),p15,salary,"CAD 105,000 to 125,000","CAD 105,000 to CAD 125,000",invented
+Llama 3.2 3B (local),p16,location,Gurugram,"Gurugram, Sector 44",wrong
+Llama 3.2 3B (local),p16,skills,,fluent english & hindi,wrong
+Llama 3.2 3B (local),p16,skills,,zendesk or freshdesk,wrong
+Llama 3.2 3B (local),p16,skills,english,,missed
+Llama 3.2 3B (local),p16,skills,freshdesk,,missed
+Llama 3.2 3B (local),p16,skills,hindi,,missed
+Llama 3.2 3B (local),p16,skills,zendesk,,missed
+Llama 3.2 3B (local),p17,skills,,customer service,invented
+Llama 3.2 3B (local),p20,salary,EUR 16.40 p/h,EUR 16.40 p/h incl. night allowance,wrong
+Llama 3.2 3B (local),p20,skills,,forklift licence (reach truck),wrong
+Llama 3.2 3B (local),p20,skills,forklift licence,,missed
+Llama 3.2 3B (local),p21,location,New York or San Francisco,New York,wrong
+Llama 3.2 3B (local),p22,company,,null,invented
+Llama 3.2 3B (local),p22,location,Work from home,Remote,invented
+Llama 3.2 3B (local),p23,skills,,practising licence,invented
+Llama 3.2 3B (local),p24,salary,18 lpa max,18 lpa,wrong
+Llama 3.2 3B (local),p26,company,,"Hartwell Talent, on behalf of a confidential client",invented
+Llama 3.2 3B (local),p26,salary,AUD 110k,AUD 110k + 15.4% super,wrong
+Llama 3.2 3B (local),p27,role,Intern - Computer Vision,Intern,wrong
+Llama 3.2 3B (local),p28,min_experience_years,,1.0,invented
+Llama 3.2 3B (local),p30,salary,"SGD 14,000-17,000 monthly","SGD 14,000-17,000",wrong
 claude-haiku-5.5,p03,salary,upto 90k per month,90k per month,wrong
+claude-haiku-5.5,p08,skills,,html/css,wrong
+claude-haiku-5.5,p08,skills,css,,missed
+claude-haiku-5.5,p08,skills,html,,missed
+claude-haiku-5.5,p16,location,Gurugram,"Gurugram, Sector 44",wrong
+claude-haiku-5.5,p16,salary,3.2 LPA,CTC 3.2 LPA,wrong
+claude-haiku-5.5,p16,skills,,fluent english & hindi,wrong
+claude-haiku-5.5,p16,skills,english,,missed
+claude-haiku-5.5,p16,skills,hindi,,missed
+claude-haiku-5.5,p17,location,Remote,Remote (Americas),wrong
+claude-haiku-5.5,p17,min_experience_years,0.0,,missed
+claude-haiku-5.5,p19,min_experience_years,0.0,,missed
+claude-haiku-5.5,p20,skills,,forklift licence (reach truck),wrong
+claude-haiku-5.5,p20,skills,forklift licence,,missed
+claude-haiku-5.5,p24,salary,18 lpa max,18 lpa,wrong

@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"Java Dev\", \"company\": \"Trellis Softworks\", \"location\": \"Noida\", \"skills\": [\"java\", \"spring boot\", \"microservices\", \"mysql\"], \"min_experience_years\": 4, \"salary\": \"18 lpa\"}",
+ "seconds": 9.69653830002062,
+ "cost": 0.0
+}

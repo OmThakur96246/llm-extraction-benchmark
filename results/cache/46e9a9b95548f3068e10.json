@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Clinical Pharmacist\", \"company\": \"Aster Valley Hospital\", \"location\": \"Nairobi\", \"skills\": [], \"min_experience_years\": 3, \"salary\": null}",
+ "seconds": 1.4234998999163508,
+ "cost": 0.0001497
+}

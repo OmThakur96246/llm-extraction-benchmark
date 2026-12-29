@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"paralegal\",\n \"company\": \"Marlowe & Finch LLP\",\n \"location\": \"Chicago\",\n \"skills\": [\"litigation support\", \"Relativity\", \"Westlaw\"],\n \"min_experience_years\": 1.5,\n \"salary\": null\n}",
+ "seconds": 7.300293100066483,
+ "cost": 0.0
+}

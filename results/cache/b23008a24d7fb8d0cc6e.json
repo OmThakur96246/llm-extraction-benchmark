@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\"role\": \"Embedded Software Engineer\", \n\"company\": \"Parallax Mobility\", \n\"location\": \"Toronto\", \n\"skills\": [\"C\", \"RTOS\", \"CAN bus\"], \n\"min_experience_years\": 1.5, \n\"salary\": \"{\\\"amount\\\": \\\"105000\\\", \\\"currency\\\": \\\"CAD\\\"}\"",
+ "seconds": 7.165577700128779,
+ "cost": 0.0
+}

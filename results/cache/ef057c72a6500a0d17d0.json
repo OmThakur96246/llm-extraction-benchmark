@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Customer Support Associate\",\n  \"company\": \"Orbitline BPO\",\n  \"location\": \"Gurugram, Sector 44\",\n  \"skills\": [\"fluent English\", \"Hindi\", \"Zendesk\", \"Freshdesk\"],\n  \"min_experience_years\": 0,\n  \"salary\": null\n}",
+ "seconds": 13.650229100137949,
+ "cost": 0.0
+}

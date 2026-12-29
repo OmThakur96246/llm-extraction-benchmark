@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\"role\": \"Cybersecurity Analyst\", \n\"company\": \"Hartwell Talent\", \n\"location\": \"Canberra\", \n\"skills\": [\"Splunk\", \"incident response\", \"Python scripting\"], \n\"min_experience_years\": 2, \n\"salary\": {\"amount\": \"110000\", \"currency\": \"AUD\", \"period\": \"yearly\"}, \n\"min_salary_percentage\": null}",
+ "seconds": 9.255789899965748,
+ "cost": 0.0
+}

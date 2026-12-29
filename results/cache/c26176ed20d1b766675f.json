@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"part-time bookkeeper\",\n  \"company\": \"Dunmore Timber\",\n  \"location\": \"Galway\",\n  \"skills\": [\"Xero\"],\n  \"min_experience_years\": 0,\n  \"salary\": null\n}",
+ "seconds": 9.2858283999376,
+ "cost": 0.0
+}

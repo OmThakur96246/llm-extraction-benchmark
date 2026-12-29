@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Content writer\", \"company\": null, \"location\": \"Work from home\", \"skills\": [\"SEO\", \"WordPress\"], \"min_experience_years\": null, \"salary\": \"Rs 0.60 per word\"}",
+ "seconds": 2.531355399871245,
+ "cost": 0.0002537
+}

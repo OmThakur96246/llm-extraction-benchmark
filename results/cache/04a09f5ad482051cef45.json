@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Systems Engineer\", \"company\": \"Mossgate\", \"location\": \"Remote (Americas)\", \"skills\": [\"Rust\"], \"min_experience_years\": null, \"salary\": \"$140K–$180K\"}",
+ "seconds": 2.020003499928862,
+ "cost": 0.0002183
+}

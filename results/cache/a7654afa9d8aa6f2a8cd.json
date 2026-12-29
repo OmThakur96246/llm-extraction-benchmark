@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"bookkeeper\", \"company\": \"Dunmore Timber\", \"location\": \"Galway\", \"skills\": [\"Xero\"], \"min_experience_years\": null, \"salary\": \"€18-20 an hour\"}",
+ "seconds": 2.5281298998743296,
+ "cost": 0.0002852
+}

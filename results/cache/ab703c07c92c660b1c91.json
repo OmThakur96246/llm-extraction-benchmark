@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"SAP FICO Consultant\", \"company\": null, \"location\": \"Hyderabad / Chennai\", \"skills\": [\"SAP FICO\", \"S/4HANA\", \"ABAP debugging\"], \"min_experience_years\": 6, \"salary\": null}",
+ "seconds": 1.6023498000577092,
+ "cost": 0.0001365
+}

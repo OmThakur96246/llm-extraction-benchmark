@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"Warehouse Operative\", \"company\": \"Driftwood Supply Co\", \"location\": \"Rotterdam\", \"skills\": [\"Forklift licence (reach truck)\"], \"min_experience_years\": 1, \"salary\": \"EUR 16.40 p/h incl. night allowance\"}",
+ "seconds": 10.142587600043043,
+ "cost": 0.0
+}

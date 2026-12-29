@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Growth Marketing Manager\",\n \"company\": \"Saffron Skies\",\n \"location\": \"Dubai\",\n \"skills\": [\"paid social\", \"Google Ads\", \"life cycle email\", \"HubSpot\"],\n \"min_experience_years\": 4,\n \"salary\": null\n}",
+ "seconds": 6.279579099966213,
+ "cost": 0.0
+}

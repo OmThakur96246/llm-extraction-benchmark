@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n  \"role\": \"Clinical Pharmacist\",\n  \"company\": \"Aster Valley Hospital, Nairobi\",\n  \"location\": \"Nairobi\",\n  \"skills\": [\"practising licence\", \"post-registration experience\"],\n  \"min_experience_years\": 3,\n  \"salary\": null\n}",
+ "seconds": 6.6431221999228,
+ "cost": 0.0
+}

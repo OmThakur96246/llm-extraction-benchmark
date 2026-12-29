@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:3b",
+ "text": "{\"role\": \"data scientist\", \"company\": \"Pebble Weather\", \"location\": \"Oslo\", \"skills\": [\"Python\", \"scikit-learn\", \"Airflow\", \"Bayesian stats\"], \"min_experience_years\": 0, \"salary\": null}",
+ "seconds": 10.018571899970993,
+ "cost": 0.0
+}

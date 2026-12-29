@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Platform Engineer, Cobalt Finch\",\n  \"company\": \"Cobalt Finch\",\n  \"location\": \"Denver\",\n  \"skills\": [\"Go\", \"Kafka\", \"gRPC\"],\n  \"min_experience_years\": 5,\n  \"salary\": \"$170k base\"\n}",
+ "seconds": 10.703701799968258,
+ "cost": 0.0
+}

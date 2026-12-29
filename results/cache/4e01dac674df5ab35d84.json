@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"DevOps Engineer\",\n  \"company\": \"Kestrel Logistik GmbH\",\n  \"location\": \"München\",\n  \"skills\": [\"Linux\", \"Ansible\", \"GitLab CI\"],\n  \"min_experience_years\": 3,\n  \"salary\": \"65.000 - 75.000 € brutto/Jahr\"\n}",
+ "seconds": 13.653823599917814,
+ "cost": 0.0
+}

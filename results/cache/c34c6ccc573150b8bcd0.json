@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Intern - Computer Vision\", \"company\": \"Vectorleaf AI\", \"location\": \"Kochi\", \"skills\": [\"OpenCV\", \"Python\", \"PyTorch\"], \"min_experience_years\": 0, \"salary\": \"₹25,000/month\"}",
+ "seconds": 1.6904831000138074,
+ "cost": 0.0001866
+}

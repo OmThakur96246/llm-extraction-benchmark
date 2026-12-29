@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Machine Learning Engineer\",\n \"company\": \"Tidepool Robotics\",\n \"location\": \"Boston, MA\",\n \"skills\": [\"PyTorch\", \"C++\", \"ROS\"],\n \"min_experience_years\": 1,\n \"salary\": null,\n \"min_salary\": 165000,\n \"max_salary\": 190000\n}",
+ "seconds": 17.25023639993742,
+ "cost": 0.0
+}

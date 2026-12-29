@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Clinical Pharmacist\",\n  \"company\": \"Aster Valley Hospital\",\n  \"location\": \"Nairobi\",\n  \"skills\": null,\n  \"min_experience_years\": 3,\n  \"salary\": null\n}",
+ "seconds": 9.872655800078064,
+ "cost": 0.0
+}

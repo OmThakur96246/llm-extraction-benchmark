@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Salesforce Developer\", \"company\": \"Cloudberry Systems\", \"location\": \"Ahmedabad\", \"skills\": [\"Apex\", \"LWC\", \"SOQL\"], \"min_experience_years\": 3, \"salary\": \"20 LPA\"}",
+ "seconds": 2.662073900224641,
+ "cost": 0.0002212
+}

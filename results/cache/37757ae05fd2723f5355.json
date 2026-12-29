@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Warehouse Operative - Nights\",\n  \"company\": \"Driftwood Supply Co\",\n  \"location\": \"Rotterdam\",\n  \"skills\": null,\n  \"min_experience_years\": 1,\n  \"salary\": \"EUR 16.40 p/h incl. night allowance\"\n}",
+ "seconds": 10.298136599827558,
+ "cost": 0.0
+}

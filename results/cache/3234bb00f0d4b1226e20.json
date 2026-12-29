@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Engineering Manager, Data Platform\", \"company\": \"Foxglove Transit\", \"location\": \"Singapore\", \"skills\": [\"Spark\", \"dbt\", \"Snowflake\"], \"min_experience_years\": 10, \"salary\": \"SGD 14,000-17,000 monthly\"}",
+ "seconds": 1.7640770999714732,
+ "cost": 0.0001961
+}

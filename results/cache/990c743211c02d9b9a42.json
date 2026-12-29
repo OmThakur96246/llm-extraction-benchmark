@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Growth Marketing Manager\", \"company\": \"Saffron Skies\", \"location\": \"Dubai\", \"skills\": [\"paid social\", \"Google Ads\", \"lifecycle email\", \"HubSpot\"], \"min_experience_years\": 4, \"salary\": null}",
+ "seconds": 1.8389213001355529,
+ "cost": 0.0002082
+}

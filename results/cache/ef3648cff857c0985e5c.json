@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Customer Support Associate\", \"company\": \"Orbitline BPO\", \"location\": \"Gurugram, Sector 44\", \"skills\": [\"fluent English & Hindi\", \"Zendesk\", \"Freshdesk\"], \"min_experience_years\": 0, \"salary\": \"CTC 3.2 LPA\"}",
+ "seconds": 2.762340100016445,
+ "cost": 0.0003427
+}

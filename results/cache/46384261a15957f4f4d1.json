@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n    \"role\": \"Cybersecurity Analyst\",\n    \"company\": \"a confidential client\",\n    \"location\": \"Canberra\",\n    \"skills\": [\"Splunk\", \"incident response\", \"Python scripting\"],\n    \"min_experience_years\": 2,\n    \"salary\": \"AUD 110k + 15.4% super\"\n}",
+ "seconds": 11.56020380021073,
+ "cost": 0.0
+}

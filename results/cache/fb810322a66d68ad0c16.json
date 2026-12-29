@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n \"role\": \"Head Chef\",\n \"company\": \"The Copper Ladle\",\n \"location\": \"Bristol\",\n \"skills\": [\"run a kitchen\", \"level 3 food hygiene\"],\n \"min_experience_years\": 1,\n \"salary\": null\n}",
+ "seconds": 6.009881899924949,
+ "cost": 0.0
+}

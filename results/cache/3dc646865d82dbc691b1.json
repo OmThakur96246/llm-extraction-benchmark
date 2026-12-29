@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Embedded Software Engineer\", \"company\": \"Parallax Mobility\", \"location\": \"Toronto\", \"skills\": [\"C\", \"RTOS\", \"CAN bus\"], \"min_experience_years\": 3, \"salary\": \"CAD 105,000 to 125,000\"}",
+ "seconds": 1.5149749000556767,
+ "cost": 0.0001682
+}

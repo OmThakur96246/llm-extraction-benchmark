@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Staff iOS Engineer\",\n  \"company\": \"Junebug Pay (YC-backed)\",\n  \"location\": \"New York or San Francisco\",\n  \"skills\": [\"Swift\", \"UIVIewKit\", \"Combine\"],\n  \"min_experience_years\": 5,\n  \"salary\": \"$210,000–$245,000\"\n}",
+ "seconds": 13.457720699952915,
+ "cost": 0.0
+}

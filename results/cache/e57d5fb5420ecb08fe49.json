@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Cybersecurity Analyst\", \"company\": null, \"location\": \"Canberra\", \"skills\": [\"Splunk\", \"incident response\", \"Python scripting\"], \"min_experience_years\": 2, \"salary\": \"AUD 110k\"}",
+ "seconds": 2.6815343000926077,
+ "cost": 0.0002724
+}

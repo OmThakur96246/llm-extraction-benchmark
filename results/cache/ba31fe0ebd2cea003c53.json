@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\"role\": \"Warehouse Operative\", \n\"company\": \"Driftwood Supply Co\", \n\"location\": \"Rotterdam\", \n\"skills\": [\"warehouse operations\", \"forklift operation\", \"night shift work\"], \n\"min_experience_years\": 1, \n\"salary\": {\"amount\": \"16.40\", \"currency\": \"EUR\", \"period\": \"hourly\"}}",
+ "seconds": 8.22440390009433,
+ "cost": 0.0
+}

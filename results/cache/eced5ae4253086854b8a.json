@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Flutter dev\", \"company\": \"Zestlane Technologies\", \"location\": \"Bengaluru\", \"skills\": [\"Flutter\", \"Firebase\", \"REST APIs\"], \"min_experience_years\": 1, \"salary\": null}",
+ "seconds": 1.8639746000990272,
+ "cost": 0.0002051
+}

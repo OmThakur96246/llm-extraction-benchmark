@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Java Dev / Spring Boot / Microservices / MySQL\",\n  \"company\": \"Trellis Softworks\",\n  \"location\": \"Noida\",\n  \"skills\": [\"java\", \"spring boot\", \"microservices\", \"mysql\"],\n  \"min_experience_years\": 4,\n  \"salary\": \"18 lpa max\"\n}",
+ "seconds": 11.89852589997463,
+ "cost": 0.0
+}

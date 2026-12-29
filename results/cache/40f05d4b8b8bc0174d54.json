@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/llama3.2:1b",
+ "text": "{\n  \"role\": null,\n  \"company\": \"Brightpan\",\n  \"location\": \"Remote\",\n  \"skills\": [\n    \"programming skills\",\n    \"data analysis\",\n    \"machine learning\",\n    \"python\",\n    \"javascript\",\n    \"sql\",\n    \"data visualization\",\n    \"data science\",\n    \"cloud computing\"\n  ],\n  \"min_experience_years\": null,\n  \"salary\": {\n    \"amount\": \"$50,000 - $70,000 per year\",\n    \"currency\": \"USD\",\n    \"period\": \"annual\"\n  }\n}",
+ "seconds": 11.424306300003082,
+ "cost": 0.0
+}

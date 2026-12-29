@@ -1,5 +1,30 @@
-{"id": "p01", "role": "Backend Developer", "company": "Nimbus Cart", "location": "Pune", "skills": ["Python", "Django", "PostgreSQL", "Docker"], "min_experience_years": 2, "salary": "₹8-12 LPA"}
-{"id": "p02", "role": "Senior Data Analyst", "company": "Lumen Orchard", "location": "Berlin", "skills": ["SQL", "Tableau"], "min_experience_years": 5, "salary": null}
-{"id": "p03", "role": "react developer", "company": null, "location": "Remote", "skills": ["reactjs", "typescript", "redux"], "min_experience_years": 3, "salary": "upto 90k per month"}
-{"id": "p04", "role": "Junior QA Tester", "company": "Fernway Games", "location": "Leeds", "skills": ["Jira"], "min_experience_years": 0, "salary": "£24,500 a year"}
+{"id": "p01", "role": "Backend Developer", "company": "Nimbus Cart", "location": "Pune", "skills": ["Python", "Django", "PostgreSQL", "Docker"], "min_experience_years": 2.0, "salary": "₹8-12 LPA"}
+{"id": "p02", "role": "Senior Data Analyst", "company": "Lumen Orchard", "location": "Berlin", "skills": ["SQL", "Tableau"], "min_experience_years": 5.0, "salary": null}
+{"id": "p03", "role": "react developer", "company": null, "location": "Remote", "skills": ["reactjs", "typescript", "redux"], "min_experience_years": 3.0, "salary": "upto 90k per month"}
+{"id": "p04", "role": "Junior QA Tester", "company": "Fernway Games", "location": "Leeds", "skills": ["Jira"], "min_experience_years": 0.0, "salary": "£24,500 a year"}
 {"id": "p05", "role": null, "company": "Quillstone", "location": null, "skills": ["Kubernetes", "Terraform", "AWS"], "min_experience_years": null, "salary": null}
+{"id": "p06", "role": "Machine Learning Engineer", "company": "Tidepool Robotics", "location": "Boston, MA", "skills": ["PyTorch", "C++", "ROS"], "min_experience_years": 4.0, "salary": "$165,000 - $190,000"}
+{"id": "p07", "role": "Accounts Executive", "company": null, "location": "Nagpur", "skills": ["Tally ERP", "GST filing", "MS Excel"], "min_experience_years": 0.0, "salary": "15000-18000 per month"}
+{"id": "p08", "role": "Product Designer", "company": "Halcyon Health", "location": "Remote", "skills": ["Figma", "design systems", "HTML", "CSS"], "min_experience_years": null, "salary": "€400/day"}
+{"id": "p09", "role": null, "company": "Brightpan", "location": null, "skills": null, "min_experience_years": null, "salary": null}
+{"id": "p10", "role": "DevOps Engineer", "company": "Kestrel Logistik GmbH", "location": "München", "skills": ["Linux", "Ansible", "GitLab CI"], "min_experience_years": 3.0, "salary": "65.000 - 75.000 € brutto/Jahr"}
+{"id": "p11", "role": "paralegal", "company": "Marlowe & Finch LLP", "location": "Chicago", "skills": ["Relativity", "Westlaw"], "min_experience_years": 1.5, "salary": "Hourly rate $32-$38"}
+{"id": "p12", "role": "Platform Engineer", "company": "Cobalt Finch", "location": "Denver", "skills": ["Go", "Kafka", "gRPC"], "min_experience_years": 5.0, "salary": "$170k"}
+{"id": "p13", "role": "Flutter dev", "company": "Zestlane Technologies", "location": "Bengaluru", "skills": ["Flutter", "Firebase", "REST APIs"], "min_experience_years": 1.0, "salary": null}
+{"id": "p14", "role": "Head Chef", "company": "The Copper Ladle", "location": "Bristol", "skills": ["level 3 food hygiene"], "min_experience_years": null, "salary": "£38k"}
+{"id": "p15", "role": "Embedded Software Engineer", "company": "Parallax Mobility", "location": "Toronto", "skills": ["C", "RTOS", "CAN bus"], "min_experience_years": 3.0, "salary": "CAD 105,000 to 125,000"}
+{"id": "p16", "role": "Customer Support Associate", "company": "Orbitline BPO", "location": "Gurugram", "skills": ["English", "Hindi", "Zendesk", "Freshdesk"], "min_experience_years": 0.0, "salary": "3.2 LPA"}
+{"id": "p17", "role": "Systems Engineer", "company": "Mossgate", "location": "Remote", "skills": ["Rust"], "min_experience_years": 0.0, "salary": "$140K–$180K"}
+{"id": "p18", "role": "SAP FICO Consultant", "company": null, "location": "Hyderabad / Chennai", "skills": ["SAP FICO", "S/4HANA", "ABAP debugging"], "min_experience_years": 6.0, "salary": null}
+{"id": "p19", "role": "data scientist", "company": "Pebble Weather", "location": "Oslo", "skills": ["Python", "scikit-learn", "Airflow", "Bayesian stats"], "min_experience_years": 0.0, "salary": null}
+{"id": "p20", "role": "Warehouse Operative", "company": "Driftwood Supply Co", "location": "Rotterdam", "skills": ["Forklift licence"], "min_experience_years": 1.0, "salary": "EUR 16.40 p/h"}
+{"id": "p21", "role": "Staff iOS Engineer", "company": "Junebug Pay", "location": "New York or San Francisco", "skills": ["Swift", "SwiftUI", "Combine"], "min_experience_years": 8.0, "salary": "$210,000–$245,000"}
+{"id": "p22", "role": "Content writer", "company": null, "location": "Work from home", "skills": ["SEO", "WordPress"], "min_experience_years": null, "salary": "Rs 0.60 per word"}
+{"id": "p23", "role": "Clinical Pharmacist", "company": "Aster Valley Hospital", "location": "Nairobi", "skills": null, "min_experience_years": 3.0, "salary": null}
+{"id": "p24", "role": "java dev", "company": "Trellis Softworks", "location": "noida", "skills": ["java", "spring boot", "microservices", "mysql"], "min_experience_years": 4.0, "salary": "18 lpa max"}
+{"id": "p25", "role": "Growth Marketing Manager", "company": "Saffron Skies", "location": "Dubai", "skills": ["paid social", "Google Ads", "lifecycle email", "HubSpot"], "min_experience_years": 4.0, "salary": null}
+{"id": "p26", "role": "Cybersecurity Analyst", "company": null, "location": "Canberra", "skills": ["Splunk", "incident response", "Python scripting"], "min_experience_years": 2.0, "salary": "AUD 110k"}
+{"id": "p27", "role": "Intern - Computer Vision", "company": "Vectorleaf AI", "location": "Kochi", "skills": ["OpenCV", "Python", "PyTorch"], "min_experience_years": 0.0, "salary": "₹25,000/month"}
+{"id": "p28", "role": "bookkeeper", "company": "Dunmore Timber", "location": "Galway", "skills": ["Xero"], "min_experience_years": null, "salary": "€18-20 an hour"}
+{"id": "p29", "role": "Salesforce Developer", "company": "Cloudberry Systems", "location": "Ahmedabad", "skills": ["Apex", "LWC", "SOQL"], "min_experience_years": 3.0, "salary": "20 LPA"}
+{"id": "p30", "role": "Engineering Manager, Data Platform", "company": "Foxglove Transit", "location": "Singapore", "skills": ["Spark", "dbt", "Snowflake"], "min_experience_years": 10.0, "salary": "SGD 14,000-17,000 monthly"}

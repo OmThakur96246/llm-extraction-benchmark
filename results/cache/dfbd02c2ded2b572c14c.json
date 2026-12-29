@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Product Designer\", \"company\": \"Halcyon Health\", \"location\": \"Remote\", \"skills\": [\"Figma\", \"design systems\", \"HTML/CSS\"], \"min_experience_years\": null, \"salary\": \"€400/day\"}",
+ "seconds": 2.6416609999723732,
+ "cost": 0.0002928
+}

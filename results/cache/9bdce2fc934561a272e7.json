@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"DevOps Engineer\", \"company\": \"Kestrel Logistik GmbH\", \"location\": \"München\", \"skills\": [\"Linux\", \"Ansible\", \"GitLab CI\"], \"min_experience_years\": 3, \"salary\": \"65.000 - 75.000 € brutto/Jahr\"}",
+ "seconds": 2.8361224001273513,
+ "cost": 0.0002661
+}

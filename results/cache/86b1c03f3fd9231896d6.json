@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Paralegal\",\n  \"company\": \"Marlowe & Finch LLP\",\n  \"location\": \"Chicago\",\n  \"skills\": [\"Relativity\", \"Westlaw\"],\n  \"min_experience_years\": 1.5,\n  \"salary\": \"$32-$38 per hour\"\n}",
+ "seconds": 11.717639199923724,
+ "cost": 0.0
+}

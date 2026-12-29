@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Staff iOS Engineer\", \"company\": \"Junebug Pay\", \"location\": \"New York or San Francisco\", \"skills\": [\"Swift\", \"SwiftUI\", \"Combine\"], \"min_experience_years\": 8, \"salary\": \"$210,000–$245,000\"}",
+ "seconds": 1.895550600020215,
+ "cost": 0.0002072
+}

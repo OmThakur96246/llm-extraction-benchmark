@@ -99,6 +99,393 @@
     "min_experience_years": null,
     "salary": null
    }
+  },
+  {
+   "id": "p06",
+   "text": "Role: Machine Learning Engineer | Company: Tidepool Robotics | Location: Boston, MA | Comp: $165,000 - $190,000 + equity | Reqs: PyTorch, C++, ROS; 4 years min. Founded in 2009, we have 15 years of experience building underwater robots.",
+   "answer": {
+    "role": "Machine Learning Engineer",
+    "company": "Tidepool Robotics",
+    "location": "Boston, MA",
+    "skills": [
+     "PyTorch",
+     "C++",
+     "ROS"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "$165,000 - $190,000"
+   }
+  },
+  {
+   "id": "p07",
+   "text": "Hiring: Accounts Executive (Female/Male) for a reputed firm in Nagpur. Tally ERP, GST filing, MS Excel. Fresher can also apply. Salary 15000-18000 per month. Timing 10 to 7.",
+   "answer": {
+    "role": "Accounts Executive",
+    "company": null,
+    "location": "Nagpur",
+    "skills": [
+     "Tally ERP",
+     "GST filing",
+     "MS Excel"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "15000-18000 per month"
+   }
+  },
+  {
+   "id": "p08",
+   "text": "Product Designer - Contract (6 months)\nHalcyon Health\nRemote, EU time zones\n€400/day\nFigma expert. You have shipped at least two mobile apps. Knowledge of design systems and basic HTML/CSS helps.",
+   "answer": {
+    "role": "Product Designer",
+    "company": "Halcyon Health",
+    "location": "Remote",
+    "skills": [
+     "Figma",
+     "design systems",
+     "HTML",
+     "CSS"
+    ],
+    "min_experience_years": null,
+    "salary": "€400/day"
+   }
+  },
+  {
+   "id": "p09",
+   "text": "Come work with us!! Great culture, free snacks, ping pong, Friday drinks!! We are Brightpan. We want rockstars and ninjas. Apply today, positions fill fast!!",
+   "answer": {
+    "role": null,
+    "company": "Brightpan",
+    "location": null,
+    "skills": null,
+    "min_experience_years": null,
+    "salary": null
+   }
+  },
+  {
+   "id": "p10",
+   "text": "DevOps Engineer (m/w/d)\nStandort: München\nFirma: Kestrel Logistik GmbH\nDas bringst du mit: mind. 3 Jahre Erfahrung, Linux, Ansible, GitLab CI\nGehalt: 65.000 - 75.000 € brutto/Jahr",
+   "answer": {
+    "role": "DevOps Engineer",
+    "company": "Kestrel Logistik GmbH",
+    "location": "München",
+    "skills": [
+     "Linux",
+     "Ansible",
+     "GitLab CI"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "65.000 - 75.000 € brutto/Jahr"
+   }
+  },
+  {
+   "id": "p11",
+   "text": "Marlowe & Finch LLP seeks a paralegal for its Chicago office. The successful candidate will have 18 months or more of litigation support experience and working knowledge of Relativity and Westlaw. Hourly rate $32-$38 depending on experience.",
+   "answer": {
+    "role": "paralegal",
+    "company": "Marlowe & Finch LLP",
+    "location": "Chicago",
+    "skills": [
+     "Relativity",
+     "Westlaw"
+    ],
+    "min_experience_years": 1.5,
+    "salary": "Hourly rate $32-$38"
+   }
+  },
+  {
+   "id": "p12",
+   "text": "EDIT: position moved from Austin to Denver!\n\nPlatform Engineer, Cobalt Finch\nAustin, TX\nGo, Kafka, gRPC\n5+ years building distributed systems\n$170k base",
+   "answer": {
+    "role": "Platform Engineer",
+    "company": "Cobalt Finch",
+    "location": "Denver",
+    "skills": [
+     "Go",
+     "Kafka",
+     "gRPC"
+    ],
+    "min_experience_years": 5.0,
+    "salary": "$170k"
+   }
+  },
+  {
+   "id": "p13",
+   "text": "Need Flutter dev for our startup. 1 yr exp min. Know Firebase + REST APIs. Bengaluru, WFO. Stipend/salary as per interview. - Zestlane Technologies",
+   "answer": {
+    "role": "Flutter dev",
+    "company": "Zestlane Technologies",
+    "location": "Bengaluru",
+    "skills": [
+     "Flutter",
+     "Firebase",
+     "REST APIs"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p14",
+   "text": "Head Chef wanted, The Copper Ladle, Bristol. 48 hr week, live-in possible. Must have run a kitchen before, level 3 food hygiene. £38k plus tips. No agencies.",
+   "answer": {
+    "role": "Head Chef",
+    "company": "The Copper Ladle",
+    "location": "Bristol",
+    "skills": [
+     "level 3 food hygiene"
+    ],
+    "min_experience_years": null,
+    "salary": "£38k"
+   }
+  },
+  {
+   "id": "p15",
+   "text": "Two openings at Parallax Mobility (Toronto):\n1) Embedded Software Engineer - C, RTOS, CAN bus, 3 years+\n2) Office Manager - see separate post\nThis post is for the embedded role. CAD 105,000 to 125,000.",
+   "answer": {
+    "role": "Embedded Software Engineer",
+    "company": "Parallax Mobility",
+    "location": "Toronto",
+    "skills": [
+     "C",
+     "RTOS",
+     "CAN bus"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "CAD 105,000 to 125,000"
+   }
+  },
+  {
+   "id": "p16",
+   "text": "Customer Support Associate\n\nAbout you\n- fluent English & Hindi\n- night shifts OK\n- Zendesk or Freshdesk\n\nAbout the job\n- Gurugram, Sector 44\n- 0-2 years\n- CTC 3.2 LPA + incentives\n\nAbout us\n- Orbitline BPO",
+   "answer": {
+    "role": "Customer Support Associate",
+    "company": "Orbitline BPO",
+    "location": "Gurugram",
+    "skills": [
+     "English",
+     "Hindi",
+     "Zendesk",
+     "Freshdesk"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "3.2 LPA"
+   }
+  },
+  {
+   "id": "p17",
+   "text": "Not your usual job ad. We don't care about degrees. We don't care about years. We care whether you can write clean Rust and talk to customers. Systems Engineer. Remote (Americas). Pay band is public: $140K–$180K. — the folks at Mossgate",
+   "answer": {
+    "role": "Systems Engineer",
+    "company": "Mossgate",
+    "location": "Remote",
+    "skills": [
+     "Rust"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "$140K–$180K"
+   }
+  },
+  {
+   "id": "p18",
+   "text": "SAP FICO Consultant\nExp: 6 to 9 Years\nLocation: Hyderabad / Chennai\nNotice period: max 30 days\nSkills: SAP FICO, S/4HANA, ABAP debugging\nInterested candidates share CV with current CTC and expected CTC",
+   "answer": {
+    "role": "SAP FICO Consultant",
+    "company": null,
+    "location": "Hyderabad / Chennai",
+    "skills": [
+     "SAP FICO",
+     "S/4HANA",
+     "ABAP debugging"
+    ],
+    "min_experience_years": 6.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p19",
+   "text": "I'm hiring a data scientist!! Python, scikit-learn, and Airflow every day. Bayesian stats would make me very happy. We're Pebble Weather, small team in Oslo, office dog included. Not sure on level yet so apply whatever your experience.",
+   "answer": {
+    "role": "data scientist",
+    "company": "Pebble Weather",
+    "location": "Oslo",
+    "skills": [
+     "Python",
+     "scikit-learn",
+     "Airflow",
+     "Bayesian stats"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p20",
+   "text": "Warehouse Operative - Nights\nDriftwood Supply Co, Rotterdam\nForklift licence (reach truck) required. 1+ year in a warehouse.\nEUR 16.40 p/h incl. night allowance\nStart: ASAP",
+   "answer": {
+    "role": "Warehouse Operative",
+    "company": "Driftwood Supply Co",
+    "location": "Rotterdam",
+    "skills": [
+     "Forklift licence"
+    ],
+    "min_experience_years": 1.0,
+    "salary": "EUR 16.40 p/h"
+   }
+  },
+  {
+   "id": "p21",
+   "text": "Staff iOS Engineer. Swift, SwiftUI, Combine. You've got 8+ years in software, 5+ of them on iOS. New York or San Francisco. $210,000–$245,000. Company: Junebug Pay (YC-backed).",
+   "answer": {
+    "role": "Staff iOS Engineer",
+    "company": "Junebug Pay",
+    "location": "New York or San Francisco",
+    "skills": [
+     "Swift",
+     "SwiftUI",
+     "Combine"
+    ],
+    "min_experience_years": 8.0,
+    "salary": "$210,000–$245,000"
+   }
+  },
+  {
+   "id": "p22",
+   "text": "Content writer reqd. Work from home. Rs 0.60 per word. Should know SEO and WordPress. Send 2 samples.",
+   "answer": {
+    "role": "Content writer",
+    "company": null,
+    "location": "Work from home",
+    "skills": [
+     "SEO",
+     "WordPress"
+    ],
+    "min_experience_years": null,
+    "salary": "Rs 0.60 per word"
+   }
+  },
+  {
+   "id": "p23",
+   "text": "Aster Valley Hospital, Nairobi, invites applications for the position of Clinical Pharmacist. Applicants must hold a valid practising licence and have a minimum of three (3) years post-registration experience. Remuneration will be commensurate with experience.",
+   "answer": {
+    "role": "Clinical Pharmacist",
+    "company": "Aster Valley Hospital",
+    "location": "Nairobi",
+    "skills": null,
+    "min_experience_years": 3.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p24",
+   "text": "java dev / spring boot / microservices / mysql / 4-6 yoe / noida / 18 lpa max / company = Trellis Softworks / f2f interview sat",
+   "answer": {
+    "role": "java dev",
+    "company": "Trellis Softworks",
+    "location": "noida",
+    "skills": [
+     "java",
+     "spring boot",
+     "microservices",
+     "mysql"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "18 lpa max"
+   }
+  },
+  {
+   "id": "p25",
+   "text": "Growth Marketing Manager at Saffron Skies\n\nWe raised $12M last month and are hiring our first marketer. Own paid social, Google Ads and lifecycle email (we use HubSpot). Ideally 4 years or more in B2C. Based in Dubai, relocation covered.",
+   "answer": {
+    "role": "Growth Marketing Manager",
+    "company": "Saffron Skies",
+    "location": "Dubai",
+    "skills": [
+     "paid social",
+     "Google Ads",
+     "lifecycle email",
+     "HubSpot"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   }
+  },
+  {
+   "id": "p26",
+   "text": "Cybersecurity Analyst, public sector. Clearance needed. Splunk, incident response, Python scripting. Canberra. AUD 110k + 15.4% super. 2 years minimum in a SOC. Recruiter: Hartwell Talent, on behalf of a confidential client.",
+   "answer": {
+    "role": "Cybersecurity Analyst",
+    "company": null,
+    "location": "Canberra",
+    "skills": [
+     "Splunk",
+     "incident response",
+     "Python scripting"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "AUD 110k"
+   }
+  },
+  {
+   "id": "p27",
+   "text": "Intern - Computer Vision\nDuration: 6 months\nStipend: ₹25,000/month\nOpenCV, Python, some PyTorch\nVectorleaf AI, Kochi\nFinal-year students welcome, no experience required",
+   "answer": {
+    "role": "Intern - Computer Vision",
+    "company": "Vectorleaf AI",
+    "location": "Kochi",
+    "skills": [
+     "OpenCV",
+     "Python",
+     "PyTorch"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "₹25,000/month"
+   }
+  },
+  {
+   "id": "p28",
+   "text": "We're after a part-time bookkeeper (20 hrs/wk) who knows Xero. Dunmore Timber, Galway. €18-20 an hour. Ideally you've done a couple of years in a similar job but we're open.",
+   "answer": {
+    "role": "bookkeeper",
+    "company": "Dunmore Timber",
+    "location": "Galway",
+    "skills": [
+     "Xero"
+    ],
+    "min_experience_years": null,
+    "salary": "€18-20 an hour"
+   }
+  },
+  {
+   "id": "p29",
+   "text": "Salesforce Developer needed!! Apex, LWC, SOQL. Minimum experience 3 years (strict). Previously listed at 14 LPA, now revised to 20 LPA. Ahmedabad office. Company: Cloudberry Systems",
+   "answer": {
+    "role": "Salesforce Developer",
+    "company": "Cloudberry Systems",
+    "location": "Ahmedabad",
+    "skills": [
+     "Apex",
+     "LWC",
+     "SOQL"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "20 LPA"
+   }
+  },
+  {
+   "id": "p30",
+   "text": "Engineering Manager, Data Platform\nFoxglove Transit - Singapore\nLead a team of 7. 10+ yrs in engineering incl. 3+ yrs managing people. Spark, dbt, Snowflake. SGD 14,000-17,000 monthly, plus bonus.",
+   "answer": {
+    "role": "Engineering Manager, Data Platform",
+    "company": "Foxglove Transit",
+    "location": "Singapore",
+    "skills": [
+     "Spark",
+     "dbt",
+     "Snowflake"
+    ],
+    "min_experience_years": 10.0,
+    "salary": "SGD 14,000-17,000 monthly"
+   }
   }
  ],
  "predictions": [
@@ -157,6 +544,301 @@
     "salary": null
    },
    "seconds": 9.073417899897322,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p06",
+   "output": null,
+   "seconds": 25.859974099788815,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p07",
+   "output": null,
+   "seconds": 17.519921800121665,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p08",
+   "output": {
+    "role": "Product Designer",
+    "company": "Halcyon Health",
+    "location": "Remote, EU time zones",
+    "skills": [
+     "Figma expert",
+     "Design systems knowledge",
+     "Basic HTML/CSS"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 6.740101000061259,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p09",
+   "output": null,
+   "seconds": 23.551222800044343,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p10",
+   "output": {
+    "role": "DevOps Engineer",
+    "company": "Kestrel Logistik GmbH",
+    "location": "München",
+    "skills": [
+     "Linux",
+     "Ansible",
+     "GitLab CI"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 6.763365400023758,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p11",
+   "output": {
+    "role": "paralegal",
+    "company": "Marlowe & Finch LLP",
+    "location": "Chicago",
+    "skills": [
+     "litigation support",
+     "Relativity",
+     "Westlaw"
+    ],
+    "min_experience_years": 1.5,
+    "salary": null
+   },
+   "seconds": 7.300293100066483,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p12",
+   "output": null,
+   "seconds": 13.656070499913767,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p13",
+   "output": null,
+   "seconds": 13.966638999991119,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p14",
+   "output": {
+    "role": "Head Chef",
+    "company": "The Copper Ladle",
+    "location": "Bristol",
+    "skills": [
+     "run a kitchen",
+     "level 3 food hygiene"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 6.009881899924949,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p15",
+   "output": null,
+   "seconds": 15.051167400088161,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p16",
+   "output": {
+    "role": "Customer Support Associate",
+    "company": "Orbitline BPO",
+    "location": "Gurugram, Sector 44",
+    "skills": [
+     "fluent English & Hindi",
+     "night shifts OK",
+     "Zendesk or Freshdesk"
+    ],
+    "min_experience_years": 0.5,
+    "salary": null
+   },
+   "seconds": 7.576304799877107,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p17",
+   "output": null,
+   "seconds": 16.02876569982618,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p18",
+   "output": null,
+   "seconds": 15.575348699931055,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p19",
+   "output": {
+    "role": "data scientist",
+    "company": "Pebble Weather",
+    "location": "Oslo",
+    "skills": [
+     "Python",
+     "scikit-learn",
+     "Airflow"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 5.761507899966091,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p20",
+   "output": null,
+   "seconds": 15.946187099907547,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p21",
+   "output": {
+    "role": "Staff iOS Engineer",
+    "company": "Junebug Pay (YC-backed)",
+    "location": "New York or San Francisco",
+    "skills": [
+     "Swift",
+     "SwiftUI",
+     "Combine"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 5.981156600173563,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p22",
+   "output": {
+    "role": "Content Writer",
+    "company": "hiring company",
+    "location": "Remote",
+    "skills": [
+     "SEO",
+     "WordPress"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 4.5084858001209795,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p23",
+   "output": {
+    "role": "Clinical Pharmacist",
+    "company": "Aster Valley Hospital, Nairobi",
+    "location": "Nairobi",
+    "skills": [
+     "practising licence",
+     "post-registration experience"
+    ],
+    "min_experience_years": 3.0,
+    "salary": null
+   },
+   "seconds": 6.6431221999228,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p24",
+   "output": {
+    "role": "Java Dev",
+    "company": "Trellis Softworks",
+    "location": "Noida",
+    "skills": [
+     "java",
+     "spring boot",
+     "microservices",
+     "mysql"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 5.989427200052887,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p25",
+   "output": {
+    "role": "Growth Marketing Manager",
+    "company": "Saffron Skies",
+    "location": "Dubai",
+    "skills": [
+     "paid social",
+     "Google Ads",
+     "life cycle email",
+     "HubSpot"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 6.279579099966213,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p26",
+   "output": null,
+   "seconds": 17.474343199981377,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p27",
+   "output": null,
+   "seconds": 13.76365639991127,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p28",
+   "output": null,
+   "seconds": 15.073517000069842,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p29",
+   "output": null,
+   "seconds": 15.05512289982289,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 1B (local)",
+   "post_id": "p30",
+   "output": null,
+   "seconds": 17.559099999954924,
    "cost_usd": 0.0
   },
   {
@@ -243,6 +925,435 @@
     "salary": null
    },
    "seconds": 9.57806079997681,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p06",
+   "output": {
+    "role": "Machine Learning Engineer",
+    "company": "Tidepool Robotics",
+    "location": "Boston, MA",
+    "skills": [
+     "PyTorch",
+     "C++",
+     "ROS"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 30.374410399934277,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p07",
+   "output": {
+    "role": "Accounts Executive",
+    "company": "a reputed firm",
+    "location": "Nagpur",
+    "skills": [
+     "Tally ERP",
+     "GST filing",
+     "MS Excel"
+    ],
+    "min_experience_years": null,
+    "salary": "15000-18000 per month"
+   },
+   "seconds": 15.707850700011477,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p08",
+   "output": {
+    "role": "Product Designer",
+    "company": "Halcyon Health",
+    "location": "Remote, EU time zones",
+    "skills": [
+     "Figma expert",
+     "Shipped at least two mobile apps"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 11.345767100108787,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p09",
+   "output": {
+    "role": null,
+    "company": "Brightpan",
+    "location": null,
+    "skills": null,
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 7.204258000012487,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p10",
+   "output": {
+    "role": "DevOps Engineer",
+    "company": "Kestrel Logistik GmbH",
+    "location": "München",
+    "skills": [
+     "Linux",
+     "Ansible",
+     "GitLab CI"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "65.000 - 75.000 € brutto/Jahr"
+   },
+   "seconds": 13.653823599917814,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p11",
+   "output": {
+    "role": "Paralegal",
+    "company": "Marlowe & Finch LLP",
+    "location": "Chicago",
+    "skills": [
+     "Relativity",
+     "Westlaw"
+    ],
+    "min_experience_years": 1.5,
+    "salary": "$32-$38 per hour"
+   },
+   "seconds": 11.717639199923724,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p12",
+   "output": {
+    "role": "Platform Engineer, Cobalt Finch",
+    "company": "Cobalt Finch",
+    "location": "Denver",
+    "skills": [
+     "Go",
+     "Kafka",
+     "gRPC"
+    ],
+    "min_experience_years": 5.0,
+    "salary": "$170k base"
+   },
+   "seconds": 10.703701799968258,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p13",
+   "output": {
+    "role": "Flutter Developer",
+    "company": "Zestlane Technologies",
+    "location": "Bengaluru",
+    "skills": [
+     "Firebase",
+     "REST APIs"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 9.3379575998988,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p14",
+   "output": {
+    "role": "Head Chef",
+    "company": "The Copper Ladle",
+    "location": "Bristol",
+    "skills": null,
+    "min_experience_years": 0.0,
+    "salary": "£38k plus tips"
+   },
+   "seconds": 11.016190099995583,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p15",
+   "output": {
+    "role": "Embedded Software Engineer",
+    "company": "Parallax Mobility",
+    "location": "Toronto",
+    "skills": [
+     "C",
+     "RTOS",
+     "CAN bus"
+    ],
+    "min_experience_years": 3.0,
+    "salary": null
+   },
+   "seconds": 10.88918050006032,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p16",
+   "output": {
+    "role": "Customer Support Associate",
+    "company": "Orbitline BPO",
+    "location": "Gurugram, Sector 44",
+    "skills": [
+     "fluent English",
+     "Hindi",
+     "Zendesk",
+     "Freshdesk"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 13.650229100137949,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p17",
+   "output": {
+    "role": "Systems Engineer",
+    "company": "Mossgate",
+    "location": "Remote (Americas)",
+    "skills": [
+     "clean Rust",
+     "customer communication"
+    ],
+    "min_experience_years": null,
+    "salary": "$140K–$180K"
+   },
+   "seconds": 12.161602000007406,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p18",
+   "output": {
+    "role": "SAP FICO Consultant",
+    "company": null,
+    "location": "Hyderabad / Chennai",
+    "skills": [
+     "SAP FICO",
+     "S/4HANA",
+     "ABAP debugging"
+    ],
+    "min_experience_years": 6.5,
+    "salary": null
+   },
+   "seconds": 11.997697100043297,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p19",
+   "output": {
+    "role": "Data Scientist",
+    "company": "Pebble Weather",
+    "location": "Oslo",
+    "skills": [
+     "Python",
+     "scikit-learn",
+     "Airflow"
+    ],
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 9.69592579989694,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p20",
+   "output": {
+    "role": "Warehouse Operative - Nights",
+    "company": "Driftwood Supply Co",
+    "location": "Rotterdam",
+    "skills": null,
+    "min_experience_years": 1.0,
+    "salary": "EUR 16.40 p/h incl. night allowance"
+   },
+   "seconds": 10.298136599827558,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p21",
+   "output": {
+    "role": "Staff iOS Engineer",
+    "company": "Junebug Pay (YC-backed)",
+    "location": "New York or San Francisco",
+    "skills": [
+     "Swift",
+     "UIVIewKit",
+     "Combine"
+    ],
+    "min_experience_years": 5.0,
+    "salary": "$210,000–$245,000"
+   },
+   "seconds": 13.457720699952915,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p22",
+   "output": {
+    "role": "Content Writer",
+    "company": null,
+    "location": "Remote",
+    "skills": [
+     "SEO",
+     "WordPress"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 9.379278800217435,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p23",
+   "output": {
+    "role": "Clinical Pharmacist",
+    "company": "Aster Valley Hospital",
+    "location": "Nairobi",
+    "skills": null,
+    "min_experience_years": 3.0,
+    "salary": null
+   },
+   "seconds": 9.872655800078064,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p24",
+   "output": {
+    "role": "Java Dev / Spring Boot / Microservices / MySQL",
+    "company": "Trellis Softworks",
+    "location": "Noida",
+    "skills": [
+     "java",
+     "spring boot",
+     "microservices",
+     "mysql"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "18 lpa max"
+   },
+   "seconds": 11.89852589997463,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p25",
+   "output": {
+    "role": "Growth Marketing Manager",
+    "company": "Saffron Skies",
+    "location": "Dubai",
+    "skills": [
+     "paid social",
+     "Google Ads",
+     "lifecycle email (using HubSpot)"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 10.792230099905282,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p26",
+   "output": {
+    "role": "Cybersecurity Analyst",
+    "company": "a confidential client",
+    "location": "Canberra",
+    "skills": [
+     "Splunk",
+     "incident response",
+     "Python scripting"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "AUD 110k + 15.4% super"
+   },
+   "seconds": 11.56020380021073,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p27",
+   "output": {
+    "role": "Intern - Computer Vision",
+    "company": "Vectorleaf AI",
+    "location": "Kochi",
+    "skills": [
+     "OpenCV",
+     "Python",
+     "some PyTorch"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 10.326078199781477,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p28",
+   "output": {
+    "role": "part-time bookkeeper",
+    "company": "Dunmore Timber",
+    "location": "Galway",
+    "skills": [
+     "Xero"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 9.2858283999376,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p29",
+   "output": {
+    "role": "Salesforce Developer",
+    "company": "Cloudberry Systems",
+    "location": "Ahmedabad",
+    "skills": [
+     "Apex",
+     "LWC",
+     "SOQL"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "20 LPA"
+   },
+   "seconds": 9.595327800139785,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Qwen 2.5 3B (local)",
+   "post_id": "p30",
+   "output": {
+    "role": "Engineering Manager, Data Platform",
+    "company": "Foxglove Transit",
+    "location": "Singapore",
+    "skills": [
+     "Spark",
+     "dbt",
+     "Snowflake"
+    ],
+    "min_experience_years": 10.0,
+    "salary": "SGD 14,000-17,000 monthly"
+   },
+   "seconds": 12.330764000071213,
    "cost_usd": 0.0
   },
   {
@@ -335,6 +1446,445 @@
    "cost_usd": 0.0
   },
   {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p06",
+   "output": {
+    "role": "Machine Learning Engineer",
+    "company": "Tidepool Robotics",
+    "location": "Boston, MA",
+    "skills": [
+     "PyTorch",
+     "C++",
+     "ROS"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "$165,000 - $190,000"
+   },
+   "seconds": 25.780721500050277,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p07",
+   "output": {
+    "role": "Accounts Executive",
+    "company": "reputed firm in Nagpur",
+    "location": "Nagpur",
+    "skills": [
+     "Tally ERP",
+     "GST filing",
+     "MS Excel"
+    ],
+    "min_experience_years": null,
+    "salary": "15000-18000 per month"
+   },
+   "seconds": 9.99361959984526,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p08",
+   "output": {
+    "role": "Product Designer",
+    "company": "Halcyon Health",
+    "location": "Remote",
+    "skills": [
+     "Figma",
+     "design systems",
+     "HTML/CSS"
+    ],
+    "min_experience_years": 1.5,
+    "salary": null
+   },
+   "seconds": 8.946014400105923,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p09",
+   "output": {
+    "role": "rockstars and ninjas",
+    "company": "Brightpan",
+    "location": "Remote",
+    "skills": [
+     "ping pong"
+    ],
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 7.241583100054413,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p10",
+   "output": {
+    "role": "DevOps Engineer",
+    "company": "Kestrel Logistik GmbH",
+    "location": "München",
+    "skills": [
+     "Linux",
+     "Ansible",
+     "GitLab CI"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "65.000 - 75.000 €/Jahr"
+   },
+   "seconds": 11.292223300086334,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p11",
+   "output": {
+    "role": "paralegal",
+    "company": "Marlowe & Finch LLP",
+    "location": "Chicago",
+    "skills": [
+     "Relativity",
+     "Westlaw"
+    ],
+    "min_experience_years": 1.5,
+    "salary": "$32-$38"
+   },
+   "seconds": 9.348163399845362,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p12",
+   "output": {
+    "role": "Platform Engineer",
+    "company": "Cobalt Finch",
+    "location": "Denver",
+    "skills": [
+     "Go",
+     "Kafka",
+     "gRPC"
+    ],
+    "min_experience_years": 5.0,
+    "salary": "$170k"
+   },
+   "seconds": 8.532612000126392,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p13",
+   "output": {
+    "role": "Flutter dev",
+    "company": "Zestlane Technologies",
+    "location": "Bengaluru",
+    "skills": [
+     "Flutter",
+     "Firebase",
+     "REST APIs"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 8.738167600007728,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p14",
+   "output": {
+    "role": "Head Chef",
+    "company": "The Copper Ladle",
+    "location": "Bristol",
+    "skills": [
+     "level 3 food hygiene"
+    ],
+    "min_experience_years": 1.0,
+    "salary": "£38k"
+   },
+   "seconds": 8.368695500073954,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p15",
+   "output": {
+    "role": "Embedded Software Engineer",
+    "company": "Parallax Mobility",
+    "location": "Toronto",
+    "skills": [
+     "C",
+     "RTOS",
+     "CAN bus"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "CAD 105,000 to CAD 125,000"
+   },
+   "seconds": 10.195749300066382,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p16",
+   "output": {
+    "role": "Customer Support Associate",
+    "company": "Orbitline BPO",
+    "location": "Gurugram, Sector 44",
+    "skills": [
+     "fluent English & Hindi",
+     "Zendesk or Freshdesk"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "3.2 LPA"
+   },
+   "seconds": 11.44229290005751,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p17",
+   "output": {
+    "role": "Systems Engineer",
+    "company": "Mossgate",
+    "location": "Remote",
+    "skills": [
+     "Rust",
+     "customer service"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "$140K–$180K"
+   },
+   "seconds": 9.198349499842152,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p18",
+   "output": {
+    "role": "SAP FICO Consultant",
+    "company": null,
+    "location": "Hyderabad / Chennai",
+    "skills": [
+     "SAP FICO",
+     "S/4HANA",
+     "ABAP debugging"
+    ],
+    "min_experience_years": 6.0,
+    "salary": null
+   },
+   "seconds": 10.250302099855617,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p19",
+   "output": {
+    "role": "data scientist",
+    "company": "Pebble Weather",
+    "location": "Oslo",
+    "skills": [
+     "Python",
+     "scikit-learn",
+     "Airflow",
+     "Bayesian stats"
+    ],
+    "min_experience_years": 0.0,
+    "salary": null
+   },
+   "seconds": 10.018571899970993,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p20",
+   "output": {
+    "role": "Warehouse Operative",
+    "company": "Driftwood Supply Co",
+    "location": "Rotterdam",
+    "skills": [
+     "Forklift licence (reach truck)"
+    ],
+    "min_experience_years": 1.0,
+    "salary": "EUR 16.40 p/h incl. night allowance"
+   },
+   "seconds": 10.142587600043043,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p21",
+   "output": {
+    "role": "Staff iOS Engineer",
+    "company": "Junebug Pay",
+    "location": "New York",
+    "skills": [
+     "Swift",
+     "SwIFTUI",
+     "Combine"
+    ],
+    "min_experience_years": 8.0,
+    "salary": "$210,000–$245,000"
+   },
+   "seconds": 9.985160399926826,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p22",
+   "output": {
+    "role": "Content Writer",
+    "company": "null",
+    "location": "Remote",
+    "skills": [
+     "SEO",
+     "WordPress"
+    ],
+    "min_experience_years": null,
+    "salary": "Rs 0.60 per word"
+   },
+   "seconds": 7.97732950001955,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p23",
+   "output": {
+    "role": "Clinical Pharmacist",
+    "company": "Aster Valley Hospital",
+    "location": "Nairobi",
+    "skills": [
+     "practising licence"
+    ],
+    "min_experience_years": 3.0,
+    "salary": null
+   },
+   "seconds": 8.088247299892828,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p24",
+   "output": {
+    "role": "Java Dev",
+    "company": "Trellis Softworks",
+    "location": "Noida",
+    "skills": [
+     "java",
+     "spring boot",
+     "microservices",
+     "mysql"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "18 lpa"
+   },
+   "seconds": 9.69653830002062,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p25",
+   "output": {
+    "role": "Growth Marketing Manager",
+    "company": "Saffron Skies",
+    "location": "Dubai",
+    "skills": [
+     "paid social",
+     "Google Ads",
+     "lifecycle email",
+     "HubSpot"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 11.646829399978742,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p26",
+   "output": {
+    "role": "Cybersecurity Analyst",
+    "company": "Hartwell Talent, on behalf of a confidential client",
+    "location": "Canberra",
+    "skills": [
+     "Splunk",
+     "incident response",
+     "Python scripting"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "AUD 110k + 15.4% super"
+   },
+   "seconds": 12.257397500099614,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p27",
+   "output": {
+    "role": "Intern",
+    "company": "Vectorleaf AI",
+    "location": "Kochi",
+    "skills": [
+     "OpenCV",
+     "Python",
+     "PyTorch"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "₹25,000/month"
+   },
+   "seconds": 9.43461859994568,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p28",
+   "output": {
+    "role": "bookkeeper",
+    "company": "Dunmore Timber",
+    "location": "Galway",
+    "skills": [
+     "Xero"
+    ],
+    "min_experience_years": 1.0,
+    "salary": "€18-20 an hour"
+   },
+   "seconds": 8.856005700072274,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p29",
+   "output": {
+    "role": "Salesforce Developer",
+    "company": "Cloudberry Systems",
+    "location": "Ahmedabad",
+    "skills": [
+     "Apex",
+     "LWC",
+     "SOQL"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "20 LPA"
+   },
+   "seconds": 9.51157830003649,
+   "cost_usd": 0.0
+  },
+  {
+   "model_id": "Llama 3.2 3B (local)",
+   "post_id": "p30",
+   "output": {
+    "role": "Engineering Manager, Data Platform",
+    "company": "Foxglove Transit",
+    "location": "Singapore",
+    "skills": [
+     "Spark",
+     "dbt",
+     "Snowflake"
+    ],
+    "min_experience_years": 10.0,
+    "salary": "SGD 14,000-17,000"
+   },
+   "seconds": 10.728652300080284,
+   "cost_usd": 0.0
+  },
+  {
    "model_id": "claude-haiku-5.5",
    "post_id": "p01",
    "output": {
@@ -421,6 +1971,441 @@
    },
    "seconds": 1.2375737999100238,
    "cost_usd": 0.0001189
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p06",
+   "output": {
+    "role": "Machine Learning Engineer",
+    "company": "Tidepool Robotics",
+    "location": "Boston, MA",
+    "skills": [
+     "PyTorch",
+     "C++",
+     "ROS"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "$165,000 - $190,000"
+   },
+   "seconds": 2.3640896000433713,
+   "cost_usd": 0.0002007
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p07",
+   "output": {
+    "role": "Accounts Executive",
+    "company": null,
+    "location": "Nagpur",
+    "skills": [
+     "Tally ERP",
+     "GST filing",
+     "MS Excel"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "15000-18000 per month"
+   },
+   "seconds": 2.449357599951327,
+   "cost_usd": 0.0002601
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p08",
+   "output": {
+    "role": "Product Designer",
+    "company": "Halcyon Health",
+    "location": "Remote",
+    "skills": [
+     "Figma",
+     "design systems",
+     "HTML/CSS"
+    ],
+    "min_experience_years": null,
+    "salary": "€400/day"
+   },
+   "seconds": 2.6416609999723732,
+   "cost_usd": 0.0002928
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p09",
+   "output": {
+    "role": null,
+    "company": "Brightpan",
+    "location": null,
+    "skills": [],
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 1.3245600999798626,
+   "cost_usd": 5.81e-05
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p10",
+   "output": {
+    "role": "DevOps Engineer",
+    "company": "Kestrel Logistik GmbH",
+    "location": "München",
+    "skills": [
+     "Linux",
+     "Ansible",
+     "GitLab CI"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "65.000 - 75.000 € brutto/Jahr"
+   },
+   "seconds": 2.8361224001273513,
+   "cost_usd": 0.0002661
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p11",
+   "output": {
+    "role": "paralegal",
+    "company": "Marlowe & Finch LLP",
+    "location": "Chicago",
+    "skills": [
+     "Relativity",
+     "Westlaw"
+    ],
+    "min_experience_years": 1.5,
+    "salary": "Hourly rate $32-$38"
+   },
+   "seconds": 2.5843925999943167,
+   "cost_usd": 0.0002573
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p12",
+   "output": {
+    "role": "Platform Engineer",
+    "company": "Cobalt Finch",
+    "location": "Denver",
+    "skills": [
+     "Go",
+     "Kafka",
+     "gRPC"
+    ],
+    "min_experience_years": 5.0,
+    "salary": "$170k"
+   },
+   "seconds": 2.508363600121811,
+   "cost_usd": 0.0002518
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p13",
+   "output": {
+    "role": "Flutter dev",
+    "company": "Zestlane Technologies",
+    "location": "Bengaluru",
+    "skills": [
+     "Flutter",
+     "Firebase",
+     "REST APIs"
+    ],
+    "min_experience_years": 1.0,
+    "salary": null
+   },
+   "seconds": 1.8639746000990272,
+   "cost_usd": 0.0002051
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p14",
+   "output": {
+    "role": "Head Chef",
+    "company": "The Copper Ladle",
+    "location": "Bristol",
+    "skills": [
+     "level 3 food hygiene"
+    ],
+    "min_experience_years": null,
+    "salary": "£38k"
+   },
+   "seconds": 2.8940524000208825,
+   "cost_usd": 0.0003003
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p15",
+   "output": {
+    "role": "Embedded Software Engineer",
+    "company": "Parallax Mobility",
+    "location": "Toronto",
+    "skills": [
+     "C",
+     "RTOS",
+     "CAN bus"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "CAD 105,000 to 125,000"
+   },
+   "seconds": 1.5149749000556767,
+   "cost_usd": 0.0001682
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p16",
+   "output": {
+    "role": "Customer Support Associate",
+    "company": "Orbitline BPO",
+    "location": "Gurugram, Sector 44",
+    "skills": [
+     "fluent English & Hindi",
+     "Zendesk",
+     "Freshdesk"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "CTC 3.2 LPA"
+   },
+   "seconds": 2.762340100016445,
+   "cost_usd": 0.0003427
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p17",
+   "output": {
+    "role": "Systems Engineer",
+    "company": "Mossgate",
+    "location": "Remote (Americas)",
+    "skills": [
+     "Rust"
+    ],
+    "min_experience_years": null,
+    "salary": "$140K–$180K"
+   },
+   "seconds": 2.020003499928862,
+   "cost_usd": 0.0002183
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p18",
+   "output": {
+    "role": "SAP FICO Consultant",
+    "company": null,
+    "location": "Hyderabad / Chennai",
+    "skills": [
+     "SAP FICO",
+     "S/4HANA",
+     "ABAP debugging"
+    ],
+    "min_experience_years": 6.0,
+    "salary": null
+   },
+   "seconds": 1.6023498000577092,
+   "cost_usd": 0.0001365
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p19",
+   "output": {
+    "role": "data scientist",
+    "company": "Pebble Weather",
+    "location": "Oslo",
+    "skills": [
+     "Python",
+     "scikit-learn",
+     "Airflow",
+     "Bayesian stats"
+    ],
+    "min_experience_years": null,
+    "salary": null
+   },
+   "seconds": 1.4827306000515819,
+   "cost_usd": 0.0001754
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p20",
+   "output": {
+    "role": "Warehouse Operative",
+    "company": "Driftwood Supply Co",
+    "location": "Rotterdam",
+    "skills": [
+     "Forklift licence (reach truck)"
+    ],
+    "min_experience_years": 1.0,
+    "salary": "EUR 16.40 p/h"
+   },
+   "seconds": 3.142680099932477,
+   "cost_usd": 0.0003517
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p21",
+   "output": {
+    "role": "Staff iOS Engineer",
+    "company": "Junebug Pay",
+    "location": "New York or San Francisco",
+    "skills": [
+     "Swift",
+     "SwiftUI",
+     "Combine"
+    ],
+    "min_experience_years": 8.0,
+    "salary": "$210,000–$245,000"
+   },
+   "seconds": 1.895550600020215,
+   "cost_usd": 0.0002072
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p22",
+   "output": {
+    "role": "Content writer",
+    "company": null,
+    "location": "Work from home",
+    "skills": [
+     "SEO",
+     "WordPress"
+    ],
+    "min_experience_years": null,
+    "salary": "Rs 0.60 per word"
+   },
+   "seconds": 2.531355399871245,
+   "cost_usd": 0.0002537
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p23",
+   "output": {
+    "role": "Clinical Pharmacist",
+    "company": "Aster Valley Hospital",
+    "location": "Nairobi",
+    "skills": [],
+    "min_experience_years": 3.0,
+    "salary": null
+   },
+   "seconds": 1.4234998999163508,
+   "cost_usd": 0.0001497
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p24",
+   "output": {
+    "role": "java dev",
+    "company": "Trellis Softworks",
+    "location": "noida",
+    "skills": [
+     "java",
+     "spring boot",
+     "microservices",
+     "mysql"
+    ],
+    "min_experience_years": 4.0,
+    "salary": "18 lpa"
+   },
+   "seconds": 2.2302005998790264,
+   "cost_usd": 0.0002518
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p25",
+   "output": {
+    "role": "Growth Marketing Manager",
+    "company": "Saffron Skies",
+    "location": "Dubai",
+    "skills": [
+     "paid social",
+     "Google Ads",
+     "lifecycle email",
+     "HubSpot"
+    ],
+    "min_experience_years": 4.0,
+    "salary": null
+   },
+   "seconds": 1.8389213001355529,
+   "cost_usd": 0.0002082
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p26",
+   "output": {
+    "role": "Cybersecurity Analyst",
+    "company": null,
+    "location": "Canberra",
+    "skills": [
+     "Splunk",
+     "incident response",
+     "Python scripting"
+    ],
+    "min_experience_years": 2.0,
+    "salary": "AUD 110k"
+   },
+   "seconds": 2.6815343000926077,
+   "cost_usd": 0.0002724
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p27",
+   "output": {
+    "role": "Intern - Computer Vision",
+    "company": "Vectorleaf AI",
+    "location": "Kochi",
+    "skills": [
+     "OpenCV",
+     "Python",
+     "PyTorch"
+    ],
+    "min_experience_years": 0.0,
+    "salary": "₹25,000/month"
+   },
+   "seconds": 1.6904831000138074,
+   "cost_usd": 0.0001866
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p28",
+   "output": {
+    "role": "bookkeeper",
+    "company": "Dunmore Timber",
+    "location": "Galway",
+    "skills": [
+     "Xero"
+    ],
+    "min_experience_years": null,
+    "salary": "€18-20 an hour"
+   },
+   "seconds": 2.5281298998743296,
+   "cost_usd": 0.0002852
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p29",
+   "output": {
+    "role": "Salesforce Developer",
+    "company": "Cloudberry Systems",
+    "location": "Ahmedabad",
+    "skills": [
+     "Apex",
+     "LWC",
+     "SOQL"
+    ],
+    "min_experience_years": 3.0,
+    "salary": "20 LPA"
+   },
+   "seconds": 2.662073900224641,
+   "cost_usd": 0.0002212
+  },
+  {
+   "model_id": "claude-haiku-5.5",
+   "post_id": "p30",
+   "output": {
+    "role": "Engineering Manager, Data Platform",
+    "company": "Foxglove Transit",
+    "location": "Singapore",
+    "skills": [
+     "Spark",
+     "dbt",
+     "Snowflake"
+    ],
+    "min_experience_years": 10.0,
+    "salary": "SGD 14,000-17,000 monthly"
+   },
+   "seconds": 1.7640770999714732,
+   "cost_usd": 0.0001961
   }
  ],
  "skipped": {

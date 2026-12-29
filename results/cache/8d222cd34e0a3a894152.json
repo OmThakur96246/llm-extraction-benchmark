@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"Machine Learning Engineer\", \"company\": \"Tidepool Robotics\", \"location\": \"Boston, MA\", \"skills\": [\"PyTorch\", \"C++\", \"ROS\"], \"min_experience_years\": 4, \"salary\": \"$165,000 - $190,000\"}",
+ "seconds": 2.3640896000433713,
+ "cost": 0.0002007
+}

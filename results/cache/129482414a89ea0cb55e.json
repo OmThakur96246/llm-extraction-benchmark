@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Product Designer\",\n  \"company\": \"Halcyon Health\",\n  \"location\": \"Remote, EU time zones\",\n  \"skills\": [\"Figma expert\", \"Shipped at least two mobile apps\"],\n  \"min_experience_years\": 0,\n  \"salary\": null\n}",
+ "seconds": 11.345767100108787,
+ "cost": 0.0
+}

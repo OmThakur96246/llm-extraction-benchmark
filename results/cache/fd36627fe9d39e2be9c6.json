@@ -1,0 +1,6 @@
+{
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "text": "{\"role\": \"paralegal\", \"company\": \"Marlowe & Finch LLP\", \"location\": \"Chicago\", \"skills\": [\"Relativity\", \"Westlaw\"], \"min_experience_years\": 1.5, \"salary\": \"Hourly rate $32-$38\"}",
+ "seconds": 2.5843925999943167,
+ "cost": 0.0002573
+}

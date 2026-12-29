@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Embedded Software Engineer\",\n  \"company\": \"Parallax Mobility\",\n  \"location\": \"Toronto\",\n  \"skills\": [\"C\", \"RTOS\", \"CAN bus\"],\n  \"min_experience_years\": 3,\n  \"salary\": null\n}",
+ "seconds": 10.88918050006032,
+ "cost": 0.0
+}

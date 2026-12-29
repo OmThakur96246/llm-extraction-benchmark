@@ -1,0 +1,6 @@
+{
+ "model": "ollama_chat/qwen2.5:3b",
+ "text": "{\n  \"role\": \"Engineering Manager, Data Platform\",\n  \"company\": \"Foxglove Transit\",\n  \"location\": \"Singapore\",\n  \"skills\": [\"Spark\", \"dbt\", \"Snowflake\"],\n  \"min_experience_years\": 10,\n  \"salary\": \"SGD 14,000-17,000 monthly\"\n}",
+ "seconds": 12.330764000071213,
+ "cost": 0.0
+}
