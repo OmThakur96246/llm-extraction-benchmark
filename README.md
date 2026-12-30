@@ -120,3 +120,7 @@ If you change a rule, change the prompt in `src/extract.py` to match, or models 
 - The first call to each local model includes loading it, which raises its average time slightly.
 - Local speed depends on the computer. These models ran on a laptop CPU.
 - Next: have a person check every answer, test Claude Opus 5.6, and add real public posts with personal details removed.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
